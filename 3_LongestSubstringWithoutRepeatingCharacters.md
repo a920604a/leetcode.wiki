@@ -37,6 +37,26 @@ public:
     }
 };
 ```
+```c++
+class Solution {
+public:
+    int lengthOfLongestSubstring(string s) {
+        //sliding window
+        int l = 0, r =0, len =0;
+        int n= s.size();
+        unordered_set<char> windows;
+        while( r<n){
+            char c = s[r++];
+            while(windows.count(c)) {
+                windows.erase(s[l++]);
+            }
+            windows.insert(c);
+            len = max(len, r-l);
+        }
+        return len;
+    }
+};
+```
 
 - 可以用固定大小的vector 代替hash table
 
@@ -59,6 +79,26 @@ public:
     }
 };
 
+```
+```c++
+class Solution {
+public:
+    int lengthOfLongestSubstring(string s) {
+        //sliding window
+        int l = 0, r =0, len =0;
+        int n= s.size();
+        vector<bool> windows(128,false);
+        while( r<n){
+            char c = s[r++];
+            while(windows[c ]) {
+                windows[s[l++]] = false;
+            }
+            windows[c] = true;
+            len = max(len, r-l);
+        }
+        return len;
+    }
+};
 ```
 
 ## analysis
