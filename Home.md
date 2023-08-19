@@ -4,3 +4,42 @@ Welcome to my leetcode wiki!
 ---
 - [1. Two Sum](1_TwoSum)
 - [3. Longest Substring Without Repeating Characters](3_LongestSubstringWithoutRepeatingCharacters)
+
+
+
+## LeetCode 75
+### Array/String
+- [1768. Merge Strings Alternately](1768_MergeStringsAlternately)
+- 1071. Greatest Common Divisor of Strings
+- [1431. Kids With the Greatest Number of Candies](1431_KidsWiththeGreatestNumberofCandies)
+- [605. Can Place Flowers](605_CanPlaceFlowers)
+- [345. Reverse Vowels of a String](345_ReverseVowelsofaString)
+- [151. Reverse Words in a String](151_ReverseWordsinaString)
+- [238. Product of Array Except Self](238_ProductofArrayExceptSelf)
+- 334. Increasing Triplet Subsequence
+- 443. String Compression
+### Two Pointers
+- [283. Move Zeroes](283_MoveZeroes)
+- [392. Is Subsequence](392_IsSubsequence)
+- [11. Container With Most Water](111_MinimumDepthofBinaryTree)
+- [1679. Max Number of K-Sum Pairs](1679_MaxNumberofK-SumPairs) need to improve it!!!
+### Sliding Window
+### Prefix Sum
+### Hash Map/Set
+### Stack Map
+### Queue
+### Linked List
+### Binary Tree - DFS
+### Binary Tree - BFS
+### Binary Search Tree - BFS
+### Graph - DFS
+### Graph - BFS
+### Heap/Priority Queue
+### Binary Search
+### Backtracking
+### DP - 1D
+### DP - Multidimensional
+### Bit Manipulation
+### Trie
+### Intervals
+### Monotonic Stack
