@@ -283,6 +283,7 @@ comments: false
 - 199 Binary Tree Right Side View
 - 235 Lowest Common Ancestor of a Binary Search Tree
 - 236 Lowest Common Ancestor of a Binary Tree
+- *1026. Maximum Difference Between Node and Ancestor
 - 508 Most Frequent Subtree Sum
 - *331 Verify Preorder Serialization of a Binary Tree
 - 116 Populating Next Right Pointers in Each Node
@@ -478,28 +479,31 @@ comments: false
 - *787 Rotated Digits
 - *402 Remove K Digits
 
+
 #### Other
-Largest Number
-Triangle
-String to Integer
-Implement strStr()
-ZigZag Conversion
-Add Binary
-Length of Last Word
-Bulls and Cows
-Simplify Path
-Compare Version Numbers
-Pascal's Triangle: I, II
-Count and Say
-Basic Calculator, Basic Calculator II
-Rectangle Area
-Find Peak Element
-Integer to English Words
-Text Justification
-Gas Station
-Self Crossing
-Patching Array
-Nim Game (List first few examples and find rules)
-Bulb Switcher
-Pain Fence
-Nested List Weight Sum
+- *179 Largest Number
+- 120 Triangle
+- *8 String to Integer
+- 28 Implement strStr()
+- 6 ZigZag Conversion
+- 67 Add Binary
+- 58 Length of Last Word
+- 299 Bulls and Cows
+- *71 Simplify Path
+- *165 Compare Version Numbers
+- 118 Pascal's Triangle
+- 119 Pascal's Triangle II
+- 38 Count and Say
+- *224 Basic Calculator
+- *227 Basic Calculator II
+- *223 Rectangle Area
+- 162 Find Peak Element
+- *273 Integer to English Words
+- 68 Text Justification
+- 134 Gas Station
+- *335 Self Crossing
+- *330 Patching Array
+- 292 Nim Game
+- 319 Bulb Switcher
+- 276 Paint Fence (Premium)
+- 339 Nested List Weight Sum (Premium)
