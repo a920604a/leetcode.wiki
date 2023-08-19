@@ -10,14 +10,14 @@ Welcome to my leetcode wiki!
 ## LeetCode 75
 ### Array/String
 - [1768. Merge Strings Alternately](1768_MergeStringsAlternately)
-- 1071. Greatest Common Divisor of Strings
+> 1071. Greatest Common Divisor of Strings
 - [1431. Kids With the Greatest Number of Candies](1431_KidsWiththeGreatestNumberofCandies)
 - [605. Can Place Flowers](605_CanPlaceFlowers)
 - [345. Reverse Vowels of a String](345_ReverseVowelsofaString)
 - [151. Reverse Words in a String](151_ReverseWordsinaString)
 - [238. Product of Array Except Self](238_ProductofArrayExceptSelf)
-- 334. Increasing Triplet Subsequence
-- 443. String Compression
+> 334. Increasing Triplet Subsequence
+> 443. String Compression
 ### Two Pointers
 - [283. Move Zeroes](283_MoveZeroes)
 - [392. Is Subsequence](392_IsSubsequence)
