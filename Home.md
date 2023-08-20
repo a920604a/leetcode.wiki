@@ -32,6 +32,8 @@ Welcome to my leetcode wiki!
 - [1732. Find the Highest Altitude](1732_FindtheHighestAltitude)
 - [724. Find Pivot Index](724_FindPivotIndex)
 ### Hash Map/Set
+- [2215. Find the Difference of Two Arrays](2215_FindtheDifferenceofTwoArrays)
+- [1207. Unique Number of Occurrences](1207_UniqueNumberofOccurrences)
 ### Stack Map
 ### Queue
 ### Linked List
@@ -49,3 +51,13 @@ Welcome to my leetcode wiki!
 ### Trie
 ### Intervals
 ### Monotonic Stack
+
+
+## SQL 50
+### Select
+### Basic Joins
+### Basic Aggregate Functions
+### Sorting and Grouping
+### Advanced Select and Joins
+### Subqueries
+### Advanced String Functions / Regex / Clause
