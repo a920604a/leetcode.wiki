@@ -24,6 +24,10 @@ Welcome to my leetcode wiki!
 - [11. Container With Most Water](111_MinimumDepthofBinaryTree)
 - [1679. Max Number of K-Sum Pairs](1679_MaxNumberofK-SumPairs) need to improve it!!!
 ### Sliding Window
+- [643. Maximum Average Subarray I](643_MaximumAverageSubarrayI)
+- [1456. Maximum Number of Vowels in a Substring of Given Length](1456_MaximumNumberofVowelsinaSubstringofGivenLength)
+- [1004. Max Consecutive Ones III](1004_MaxConsecutiveOnesIII)
+- [1493. Longest Subarray of 1's After Deleting One Element](1493_LongestSubarrayof1'sAfterDeletingOneElement)
 ### Prefix Sum
 ### Hash Map/Set
 ### Stack Map
