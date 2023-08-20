@@ -29,6 +29,8 @@ Welcome to my leetcode wiki!
 - [1004. Max Consecutive Ones III](1004_MaxConsecutiveOnesIII)
 - [1493. Longest Subarray of 1's After Deleting One Element](1493_LongestSubarrayof1'sAfterDeletingOneElement)
 ### Prefix Sum
+- [1732. Find the Highest Altitude](1732_FindtheHighestAltitude)
+- [724. Find Pivot Index](724_FindPivotIndex)
 ### Hash Map/Set
 ### Stack Map
 ### Queue
