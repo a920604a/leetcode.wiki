@@ -30,6 +30,26 @@ public:
         return isSubtree(root->left, subRoot) || isSubtree(root->right, subRoot);
     }
 };
+
+class Solution {
+public:
+    bool isVaild(TreeNode* root, TreeNode* subRoot) {
+        
+       if(!root && !subRoot) return true;
+       if(!root || !subRoot) return false;
+       if(root->val == subRoot->val)  return isVaild(root->left, subRoot->left) && isVaild(root->right, subRoot->right);
+       else return false;
+    }
+    bool isSubtree(TreeNode* root, TreeNode* subRoot) {
+       if(!root && !subRoot) return true;
+       if(!root || !subRoot) return false;
+       bool ret = false;
+       if(root->val == subRoot->val) ret |= isVaild(root, subRoot);
+       ret |= (isSubtree(root->left, subRoot) || isSubtree(root->right, subRoot));
+       return ret;
+    }
+};
+
 ```
 ```c++
 class Solution {
