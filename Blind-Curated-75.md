@@ -26,10 +26,10 @@ comments: false
 - 322 Coin Change (Medium) v
 > *983. Minimum Cost For Tickets
 - *300 Longest Increasing Subsequence (Medium) *
-- *297 Serialize and Deserialize Binary Tree (Hard)
-- 295 Find Median from Data Stream (Hard)
+- *297 Serialize and Deserialize Binary Tree (Hard) *
+- 295 Find Median from Data Stream (Hard) *
 > *480. Sliding Window Median
-- 268 Missing Number (Easy)
+- 268 Missing Number (Easy) *
 > 136. Single Number
 > 287. Find the Duplicate Number
 > *41. First Missing Positive
