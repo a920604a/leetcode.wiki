@@ -35,24 +35,24 @@ comments: false
 > *41. First Missing Positive
 > 645. Set Mismatch
 > 448. Find All Numbers Disappeared in an Array
-- 242 Valid Anagram (Easy)
+- 242 Valid Anagram (Easy) v
 > 49. Group Anagrams
 > 438. Find All Anagrams in a String
-- 238 Product of Array Except Self (Medium)
+- 238 Product of Array Except Self (Medium) v
 > 42. Trapping Rain Water
 > 152. Maximum Product Subarray
-- 235. Lowest Common Ancestor of a Binary Search Tree (Medium)
+- 235. Lowest Common Ancestor of a Binary Search Tree (Medium) v
 > 236. Lowest Common Ancestor of a Binary Tree
-- 230 Kth Smallest Element in a BST (Medium)
+- 230 Kth Smallest Element in a BST (Medium) v
 > 94. Binary Tree Inorder Traversal
 > *671. Second Minimum Node In a Binary Tree
-- 226 Invert Binary Tree (Easy)
-- 217 Contains Duplicate (Easy)
+- 226 Invert Binary Tree (Easy) v
+- 217 Contains Duplicate (Easy) v
 > 219 Contains Duplicate II
 > 220 Contains Duplicate III
 > *220. Contains Duplicate III
-- 213 House Robber II (Medium)
-> 198. House Robber
+- 213 House Robber II (Medium) *
+> 198. House Robber v
 > *337. House Robber III
 - *212 Word Search II (Hard)
 > *980. Unique Paths III
