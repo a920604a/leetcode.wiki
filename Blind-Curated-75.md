@@ -57,11 +57,11 @@ comments: false
 - *212 Word Search II (Hard) *
 > *980. Unique Paths III
 - *211 Design Add and Search Words Data Structure (Medium) *
-- 208 Implement Trie (Prefix Tree) (Medium)
+- 208 Implement Trie (Prefix Tree) (Medium) *
 > *211 Design Add and Search Words Data Structure (Medium)
 > *648. Replace Words
 > *676. Implement Magic Dictionary
-- *207 Course Schedule (Medium)
+- *207 Course Schedule (Medium) x
 - 206 Reverse Linked List (Easy)
 > 92. Reverse Linked List II
 > *234. Palindrome Linked List
