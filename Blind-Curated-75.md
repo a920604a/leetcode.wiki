@@ -62,7 +62,7 @@ comments: false
 > *648. Replace Words
 > *676. Implement Magic Dictionary
 - *207 Course Schedule (Medium) x
-- 206 Reverse Linked List (Easy)
+- 206 Reverse Linked List (Easy) *
 > 92. Reverse Linked List II
 > *234. Palindrome Linked List
 > 25. Reverse Nodes in k-Group
