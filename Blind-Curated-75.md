@@ -56,7 +56,7 @@ comments: false
 > *337. House Robber III *
 - *212 Word Search II (Hard) *
 > *980. Unique Paths III
-- *211 Design Add and Search Words Data Structure (Medium)
+- *211 Design Add and Search Words Data Structure (Medium) *
 - 208 Implement Trie (Prefix Tree) (Medium)
 > *211 Design Add and Search Words Data Structure (Medium)
 > *648. Replace Words
