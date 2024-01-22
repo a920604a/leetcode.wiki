@@ -84,7 +84,7 @@ comments: false
 - *153. Find Minimum in Rotated Sorted Array (Medium)
 > 33. Search in Rotated Sorted Array
 > *154. Find Minimum in Rotated Sorted Array II
-- 152 Maximum Product Subarray (Medium)
+- 152 Maximum Product Subarray (Medium) * 
 > 53. Maximum Subarray
 > 238. Product of Array Except Self
 > 628. Maximum Product of Three Numbers
