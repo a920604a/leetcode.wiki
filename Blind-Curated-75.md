@@ -89,14 +89,14 @@ comments: false
 > 238. Product of Array Except Self
 > 628. Maximum Product of Three Numbers
 > *713. Subarray Product Less Than K
-- 143 Reorder List (Medium)
+- 143 Reorder List (Medium) x
 > 2095. Delete the Middle Node of a Linked List
 > 19. Remove Nth Node From End of List
 > 203. Remove Linked List Elements
 > 876. Middle of the Linked List
 > 1721. Swapping Nodes in a Linked List
 > *24. Swap Nodes in Pairs
-- 141 Linked List Cycle (Easy)
+- 141 Linked List Cycle (Easy) *
 > 142. Linked List Cycle II
 > 202. Happy Number
 - *139 Word Break (Medium)
