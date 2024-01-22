@@ -99,7 +99,7 @@ comments: false
 - 141 Linked List Cycle (Easy) *
 > 142. Linked List Cycle II
 > 202. Happy Number
-- *139 Word Break (Medium)
+- *139 Word Break (Medium) * 
 > *140. Word Break II
 - 133 Clone Graph (Medium)
 > *138. Copy List with Random Pointer
