@@ -103,7 +103,7 @@ comments: false
 > *140. Word Break II
 - 133 Clone Graph (Medium)
 > *138. Copy List with Random Pointer
-- *128 Longest Consecutive Sequence (Medium)
+- *128 Longest Consecutive Sequence (Medium) *
 - 125 Valid Palindrome
 > 234. Palindrome Linked List
 > *680. Valid Palindrome II
