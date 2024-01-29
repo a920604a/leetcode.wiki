@@ -68,7 +68,7 @@ comments: false
 > 25. Reverse Nodes in k-Group
 > 2074. Reverse Nodes in Even Length Groups
 > 2130. Maximum Twin Sum of a Linked List
-- 200 Number of Islands (Medium)
+- 200 Number of Islands (Medium) v
 > *130. Surrounded Regions
 > 695 Max Area of Island (Medium)
 > 1905 Count Sub Islands (Medium)
@@ -76,12 +76,12 @@ comments: false
 > 1254 Number of Closed Islands (Medium)
 > 1020 Number of Enclaves (Medium)
 > 733 Flood Fill (Easy) 
-- 198 House Robber (Easy)
-- 191 Number of 1 Bits (Easy)
-- 190 Reverse Bits (Easy)
+- 198 House Robber (Easy) v
+- 191 Number of 1 Bits (Easy) v
+- 190 Reverse Bits (Easy) v
 > 7. Reverse Integer
 > 2119. A Number After a Double Reversal
-- *153. Find Minimum in Rotated Sorted Array (Medium)
+- *153. Find Minimum in Rotated Sorted Array (Medium) v
 > 33. Search in Rotated Sorted Array
 > *154. Find Minimum in Rotated Sorted Array II
 - 152 Maximum Product Subarray (Medium) * 
@@ -101,26 +101,26 @@ comments: false
 > 202. Happy Number
 - *139 Word Break (Medium) * 
 > *140. Word Break II
-- 133 Clone Graph (Medium)
+- 133 Clone Graph (Medium) v
 > *138. Copy List with Random Pointer
 - *128 Longest Consecutive Sequence (Medium) *
-- 125 Valid Palindrome
+- 125 Valid Palindrome v
 > 234. Palindrome Linked List
 > *680. Valid Palindrome II
 > 2108. Find First Palindromic String in the Array
-- 124 Binary Tree Maximum Path Sum (Hard)
+- 124 Binary Tree Maximum Path Sum (Hard) x 
 > 112. Path Sum
 > 113. Path Sum II
 > 437. Path Sum III
 > 129. Sum Root to Leaf Numbers
 > *687. Longest Univalue Path
-- 121 Best Time to Buy and Sell Stock (Easy)
+- 121 Best Time to Buy and Sell Stock (Easy) v
 > 122. Best Time to Buy and Sell Stock II
 > *123. Best Time to Buy and Sell Stock III
 > *188. Best Time to Buy and Sell Stock IV
 > *309. Best Time to Buy and Sell Stock with Cooldown
 > *714. Best Time to Buy and Sell Stock with Transaction Fee
-- 105 Construct Binary Tree from Preorder and Inorder Traversal
+- 105 Construct Binary Tree from Preorder and Inorder Traversal v
 > 106. Construct Binary Tree from Inorder and Postorder Traversal
 - 104 Maximum Depth of Binary Tree (Easy)
 > *110. Balanced Binary Tree
