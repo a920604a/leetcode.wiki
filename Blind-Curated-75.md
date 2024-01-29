@@ -123,8 +123,8 @@ comments: false
 - 105 Construct Binary Tree from Preorder and Inorder Traversal v
 > 106. Construct Binary Tree from Inorder and Postorder Traversal v
 - 104 Maximum Depth of Binary Tree (Easy) v 
-> *110. Balanced Binary Tree
-> 111 Minimum Depth of Binary Tree
+> *110. Balanced Binary Tree * 
+> 111 Minimum Depth of Binary Tree *
 > 559. Maximum Depth of N-ary Tree
 - 102 Binary Tree Level Order Traversal (Medium)
 > 94 Binary Tree Inorder Traversal (Easy)
