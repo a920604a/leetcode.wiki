@@ -115,14 +115,14 @@ comments: false
 > 129. Sum Root to Leaf Numbers
 > *687. Longest Univalue Path
 - 121 Best Time to Buy and Sell Stock (Easy) v
-> 122. Best Time to Buy and Sell Stock II
+> 122. Best Time to Buy and Sell Stock II v
 > *123. Best Time to Buy and Sell Stock III
 > *188. Best Time to Buy and Sell Stock IV
 > *309. Best Time to Buy and Sell Stock with Cooldown
 > *714. Best Time to Buy and Sell Stock with Transaction Fee
 - 105 Construct Binary Tree from Preorder and Inorder Traversal v
-> 106. Construct Binary Tree from Inorder and Postorder Traversal
-- 104 Maximum Depth of Binary Tree (Easy)
+> 106. Construct Binary Tree from Inorder and Postorder Traversal v
+- 104 Maximum Depth of Binary Tree (Easy) v 
 > *110. Balanced Binary Tree
 > 111 Minimum Depth of Binary Tree
 > 559. Maximum Depth of N-ary Tree
