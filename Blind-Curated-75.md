@@ -126,19 +126,19 @@ comments: false
 > *110. Balanced Binary Tree * 
 > 111 Minimum Depth of Binary Tree *
 > 559. Maximum Depth of N-ary Tree
-- 102 Binary Tree Level Order Traversal (Medium)
+- 102 Binary Tree Level Order Traversal (Medium) *
 > 94 Binary Tree Inorder Traversal (Easy)
 > 144 Binary Tree Preorder Traversal (Easy)
 > 145 Binary Tree Postorder Traversal (Easy)
-> 107 Binary Tree Level Order Traversal II (Medium)
-> 103 Binary Tree Zigzag Level Order Traversal (Medium)
+> 107 Binary Tree Level Order Traversal II (Medium) v
+> 103 Binary Tree Zigzag Level Order Traversal (Medium) v
 > 965 Univalued Binary Tree (Easy)
-> 637. Average of Levels in Binary Tree
-> 429. N-ary Tree Level Order Traversal
+> 637. Average of Levels in Binary Tree v
+> 429. N-ary Tree Level Order Traversal v
 > 589. N-ary Tree Preorder Traversal
 > 590. N-ary Tree Postorder Traversal
 > 993. Cousins in Binary Tree
-- 100 Same Tree (Easy)
+- 100 Same Tree (Easy) v
 - 98 Validate Binary Search Tree (Medium)
 > 450 Delete Node in a BST (Medium)
 > 701 Insert into a Binary Search Tree (Medium)
