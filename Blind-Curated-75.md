@@ -140,12 +140,12 @@ comments: false
 > 993. Cousins in Binary Tree
 - 100 Same Tree (Easy) v
 - 98 Validate Binary Search Tree (Medium) *
-> 450 Delete Node in a BST (Medium)
-> 701 Insert into a Binary Search Tree (Medium)
-> 700 Search in a Binary Search Tree (Easy)
+> 450 Delete Node in a BST (Medium) *
+> 701 Insert into a Binary Search Tree (Medium) v
+> 700 Search in a Binary Search Tree (Easy) v
 > 94. Binary Tree Inorder Traversal v
 > 501. Find Mode in Binary Search Tree v
-- *91 Decode Ways (Medium)
+- 91 Decode Ways (Medium) *
 - 79 Word Search (Medium) * 
 > *212. Word Search II *
 - 76 Minimum Window Substring (Hard)
