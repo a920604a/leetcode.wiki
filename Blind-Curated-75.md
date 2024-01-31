@@ -148,9 +148,9 @@ comments: false
 - 91 Decode Ways (Medium) *
 - 79 Word Search (Medium) * 
 > *212. Word Search II *
-- 76 Minimum Window Substring (Hard)
-> 209 Minimum Size Subarray Sum
-> 567. Permutation in String
+- 76 Minimum Window Substring (Hard) *
+> 209 Minimum Size Subarray Sum v
+> 567. Permutation in String *
 > *239 Sliding Window Maximum
 > *30. Substring with Concatenation of All Words
 > 567 Permutation in String (Medium)
