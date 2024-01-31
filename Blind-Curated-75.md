@@ -139,12 +139,12 @@ comments: false
 > 590. N-ary Tree Postorder Traversal
 > 993. Cousins in Binary Tree
 - 100 Same Tree (Easy) v
-- 98 Validate Binary Search Tree (Medium)
+- 98 Validate Binary Search Tree (Medium) *
 > 450 Delete Node in a BST (Medium)
 > 701 Insert into a Binary Search Tree (Medium)
 > 700 Search in a Binary Search Tree (Easy)
-> 94. Binary Tree Inorder Traversal
-> 501. Find Mode in Binary Search Tree
+> 94. Binary Tree Inorder Traversal v
+> 501. Find Mode in Binary Search Tree v
 - *91 Decode Ways (Medium)
 - 79 Word Search (Medium) * 
 > *212. Word Search II *
