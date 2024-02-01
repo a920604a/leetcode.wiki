@@ -151,15 +151,15 @@ comments: false
 - 76 Minimum Window Substring (Hard) *
 > 209 Minimum Size Subarray Sum v
 > 567. Permutation in String *
-> *239 Sliding Window Maximum
-> *30. Substring with Concatenation of All Words
+> 239 Sliding Window Maximum *
+> 30. Substring with Concatenation of All Words x
 > 567 Permutation in String (Medium)
-- *73 Set Matrix Zeroes (Medium)
-- 70 Climbing Stairs (Easy)
-> 1137. N-th Tribonacci Number
-> 509. Fibonacci Number
-> 746. Min Cost Climbing Stairs
-- 62 Unique Paths (Medium)
+- 73 Set Matrix Zeroes (Medium) x
+- 70 Climbing Stairs (Easy) v
+> 1137. N-th Tribonacci Number v
+> 509. Fibonacci Number v
+> 746. Min Cost Climbing Stairs v
+- 62 Unique Paths (Medium) 
 > 63. Unique Paths II
 > 64. Minimum Path Sum
 > 2087. Minimum Cost Homecoming of a Robot in a Grid
