@@ -159,9 +159,9 @@ comments: false
 > 1137. N-th Tribonacci Number v
 > 509. Fibonacci Number v
 > 746. Min Cost Climbing Stairs v
-- 62 Unique Paths (Medium) 
-> 63. Unique Paths II
-> 64. Minimum Path Sum
+- 62 Unique Paths (Medium) v
+> 63. Unique Paths II v
+> 64. Minimum Path Sum v
 > 2087. Minimum Cost Homecoming of a Robot in a Grid
 - 57 Insert Interval (Medium)
 - 56 Merge Intervals (Medium)
