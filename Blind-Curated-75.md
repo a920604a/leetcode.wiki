@@ -163,15 +163,15 @@ comments: false
 > 63. Unique Paths II v
 > 64. Minimum Path Sum v
 > 2087. Minimum Cost Homecoming of a Robot in a Grid
-- 57 Insert Interval (Medium)
-- 56 Merge Intervals (Medium)
-> 986. Interval List Intersections
-- 55 Jump Game (Medium)
-> 45. Jump Game II
-- 54 Spiral Matrix (Medium)
-> 59. Spiral Matrix II
+- 57 Insert Interval (Medium) v
+- 56 Merge Intervals (Medium) v
+> 986. Interval List Intersections v
+- 55 Jump Game (Medium) *
+> 45. Jump Game II *
+- 54 Spiral Matrix (Medium) *
+> 59. Spiral Matrix II v
 > *885. Spiral Matrix III
-- 53 Maximum Subarray (Easy)
+- 53 Maximum Subarray (Medium)
 > 121. Best Time to Buy and Sell Stock
 > 152. Maximum Product Subarray
 > *697. Degree of an Array
