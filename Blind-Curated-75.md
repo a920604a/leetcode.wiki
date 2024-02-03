@@ -36,7 +36,7 @@ comments: false
 > 645. Set Mismatch
 > 448. Find All Numbers Disappeared in an Array
 - 242 Valid Anagram (Easy) v
-> 49. Group Anagrams
+> 49. Group Anagrams v
 > 438. Find All Anagrams in a String
 - 238 Product of Array Except Self (Medium) v
 > 42. Trapping Rain Water
@@ -170,18 +170,17 @@ comments: false
 > 45. Jump Game II *
 - 54 Spiral Matrix (Medium) *
 > 59. Spiral Matrix II v
-> *885. Spiral Matrix III
-- 53 Maximum Subarray (Medium)
-> 121. Best Time to Buy and Sell Stock
-> 152. Maximum Product Subarray
-> *697. Degree of an Array
-- 49 Group Anagrams (Medium)
-> 242. Valid Anagram
-- 48 Rotate Image (Medium)
-> 1886. Determine Whether Matrix Can Be Obtained By Rotation
-> 697. Degree of an Array
-- 39 Combination Sum (Medium)
-> 40. Combination Sum II
+> *885. Spiral Matrix III 
+- 53 Maximum Subarray (Medium) v
+> 121. Best Time to Buy and Sell Stock v
+> 152. Maximum Product Subarray v
+> 697. Degree of an Array v
+- 49 Group Anagrams (Medium) v
+> 242. Valid Anagram v
+- 48 Rotate Image (Medium) * 
+> 1886. Determine Whether Matrix Can Be Obtained By Rotation v
+- 39 Combination Sum (Medium) v
+> 40. Combination Sum II *
 > 216. Combination Sum III
 > 17. Letter Combinations of a Phone Number
 > 77. Combinations
