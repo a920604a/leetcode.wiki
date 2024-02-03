@@ -14,6 +14,40 @@ comments: false
 ```c++
 class Solution {
 public:
+    bool isValid(string path)
+    {
+        stack<char> sta;
+        for(char c:path){
+            if(c=='(') sta.push(c);
+            else{
+                if(sta.empty()) return false;
+                else if(c==')' && sta.top() == '(') sta.pop();
+                else return false;
+            }
+        }
+        return sta.empty();
+    }
+    void dfs(int n ,string path, vector<string> &rets){
+        if(path.size() == 2*n)
+        {
+            if(isValid(path) ) rets.push_back(path);
+            return ;
+        }
+        dfs(n, path+'(', rets);
+        dfs(n, path+')', rets);
+    }
+    vector<string> generateParenthesis(int n) {
+        vector<string>  rets;
+        string path="";
+        dfs(n, path, rets);
+        return rets;
+        
+    }
+};
+```
+```c++
+class Solution {
+public:
     vector<string> ret;
     void backtracking(int l, int r, string  path){
         // 目前為止右括號用的比左括號多

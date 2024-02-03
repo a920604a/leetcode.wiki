@@ -3,6 +3,7 @@ title: 20. Valid Parentheses
 
 tags:  
     - stack
+    - Two Pointers
 categories: leetcode
 comments: false
 ---

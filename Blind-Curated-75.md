@@ -181,40 +181,40 @@ comments: false
 > 1886. Determine Whether Matrix Can Be Obtained By Rotation v
 - 39 Combination Sum (Medium) v
 > 40. Combination Sum II *
-> 216. Combination Sum III
-> 17. Letter Combinations of a Phone Number
-> 77. Combinations
-- 33 Search in Rotated Sorted Array (Medium)
-> *81. Search in Rotated Sorted Array II
-> *153. Find Minimum in Rotated Sorted Array
-> *154. Find Minimum in Rotated Sorted Array II
-- 23 Merge k Sorted Lists (Hard)
-> 21. Merge Two Sorted Lists
-> *264. Ugly Number II
-- 21 Merge Two Sorted Lists (Medium)
-- 20 Valid Parentheses (Easy)
-> 22. Generate Parentheses
-> *32. Longest Valid Parentheses
-- 19 Remove Nth Node From End of List (Medium)
-> 2095. Delete the Middle Node of a Linked List
-> 1721. Swapping Nodes in a Linked List
-- 15 3Sum (Medium)
-> 16. 3Sum Closest
-> 18. 4Sum 
-- 11 Container With Most Water (Medium)
-> 42. Trapping Rain Water
+> 216. Combination Sum III v
+> 17. Letter Combinations of a Phone Number v
+> 77. Combinations v
+- 33 Search in Rotated Sorted Array (Medium) x
+> 81. Search in Rotated Sorted Array II (Medium) x
+> 153. Find Minimum in Rotated Sorted Array (Medium) v
+> 154. Find Minimum in Rotated Sorted Array II (Hard) *
+- 23 Merge k Sorted Lists (Hard) v
+> 21. Merge Two Sorted Lists v
+> 264. Ugly Number II *
+- 21 Merge Two Sorted Lists  v
+- 20 Valid Parentheses (Easy) v
+> 22. Generate Parentheses v
+> 32. Longest Valid Parentheses x
+- 19 Remove Nth Node From End of List (Medium) v
+> 2095. Delete the Middle Node of a Linked List v
+> 1721. Swapping Nodes in a Linked List v
+- 15 3Sum (Medium) v
+> 16. 3Sum Closest *
+> 18. 4Sum v
+- 11 Container With Most Water (Medium) v
+> 42. Trapping Rain Water x
 - 5 Longest Palindromic Substring (Medium)
-> 516. Longest Palindromic Subsequence
+> 516. Longest Palindromic Subsequence *
 > *214. Shortest Palindrome
-> *336. Palindrome Pairs
-> 647. Palindromic Substrings
-- 3 Longest Substring Without Repeating Characters (Medium)
+> 336. Palindrome Pairs x
+> 647. Palindromic Substrings *
+- 3 Longest Substring Without Repeating Characters (Medium) v
 > *1695. Maximum Erasure Value
 > *992. Subarrays with K Different Integers
-- 1 Two Sum (Easy)
-> 167. Two Sum II - Input Array Is Sorted
-> *653. Two Sum IV - Input is a BST
-> 560. Subarray Sum Equals K
+- 1 Two Sum (Easy) v
+> 167. Two Sum II - Input Array Is Sorted v
+> 653. Two Sum IV - Input is a BST v
+> 560. Subarray Sum Equals K *
 > 2006. Count Number of Pairs With Absolute Difference K
 
 > 1679. Max Number of K-Sum Pairs

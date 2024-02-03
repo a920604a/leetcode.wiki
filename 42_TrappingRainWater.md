@@ -38,7 +38,6 @@ public:
 
 - can reduce space complexity `O(1)`
 
-s
 #### option 2 - monotoic stack
 ```c++
 class Solution {

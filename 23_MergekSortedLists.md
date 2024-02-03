@@ -80,6 +80,32 @@ public:
     }
 };
 ```
+```c++
+class Solution {
+public:
+    ListNode* mergeKLists(vector<ListNode*>& lists) {
+        ListNode *ret = new ListNode(-1);
+        ListNode *t = ret;
+        priority_queue<int, vector<int>, greater<int>> pq;
+        for(ListNode *l :lists)
+        {
+            ListNode *cur = l;
+            while(cur){
+                pq.push(cur->val);
+                cur=cur->next;
+            }
+        }
+        while(!pq.empty())
+        {
+            t->next = new ListNode(pq.top());
+            pq.pop();
+            t=t->next;
+        }
+        return ret->next;
+        
+    }
+};
+```
 
 > heap pop `O(logn)`
 > heap push `O(logn)`
@@ -87,8 +113,8 @@ public:
 
 ## analysis 
 - option 1 merge
-    - time complexity `O(n^2)`
-    - space complexity `O(nk)`
+    - time complexity `O(nk)` 
+    - space complexity `O(1)`
 - option 2 heap
     - time complexity `O(nlogk)`
-    - space complexity `O(n)k`
+    - space complexity `O(n+k)`

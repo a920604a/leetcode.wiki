@@ -11,7 +11,10 @@ comments: false
 ## [problem](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/)
 
 ## solution
-
+- two round
+```c++
+```
+- one round
 ```c++
 class Solution {
 public:
