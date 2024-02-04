@@ -18,7 +18,7 @@ comments: false
 - *417 Pacific Atlantic Water Flow (Medium)  x
 - 371 Sum of Two Integers (Medium) *
 > 2. Add Two Numbers
-- 347 Top K Frequent Elements (Medium) *
+- 347 Top K Frequent Elements (Medium) v
 > 215. Kth Largest Element in an Array
 > 692. Top K Frequent Words 
 - *338 Counting Bits (Easy) * 
