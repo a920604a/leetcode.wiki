@@ -18,14 +18,14 @@ comments: false
 - *417 Pacific Atlantic Water Flow (Medium)  x
 - 371 Sum of Two Integers (Medium) *
 > 2. Add Two Numbers
-- 347 Top K Frequent Elements (Medium) v
+- 347 Top K Frequent Elements (Medium) v (Option: bucket sorting)
 > 215. Kth Largest Element in an Array
 > 692. Top K Frequent Words 
 - 338 Counting Bits (Easy) v
 > 191. Number of 1 Bits
 - 322 Coin Change (Medium) v
 > *983. Minimum Cost For Tickets
-- *300 Longest Increasing Subsequence (Medium) *
+- 300 Longest Increasing Subsequence (Medium) v (Option: Binary Search)
 - *297 Serialize and Deserialize Binary Tree (Hard) *
 - 295 Find Median from Data Stream (Hard) *
 > *480. Sliding Window Median
