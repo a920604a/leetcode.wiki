@@ -29,10 +29,10 @@ comments: false
 - *297 Serialize and Deserialize Binary Tree (Hard) *
 - 295 Find Median from Data Stream (Hard) *
 > *480. Sliding Window Median
-- 268 Missing Number (Easy) *
-> 136. Single Number
-> 287. Find the Duplicate Number
-> *41. First Missing Positive
+- 268 Missing Number (Easy) v
+> 136. Single Number v
+> 287. Find the Duplicate Number *
+> 41. First Missing Positive *
 > 645. Set Mismatch
 > 448. Find All Numbers Disappeared in an Array
 - 242 Valid Anagram (Easy) v
