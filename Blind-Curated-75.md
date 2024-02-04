@@ -21,7 +21,7 @@ comments: false
 - 347 Top K Frequent Elements (Medium) v
 > 215. Kth Largest Element in an Array
 > 692. Top K Frequent Words 
-- *338 Counting Bits (Easy) * 
+- 338 Counting Bits (Easy) v
 > 191. Number of 1 Bits
 - 322 Coin Change (Medium) v
 > *983. Minimum Cost For Tickets
