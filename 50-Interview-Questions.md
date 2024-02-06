@@ -27,7 +27,7 @@ arr2 = [2,4,6]
 median(arr1, arr2)  = 3.5
 ```
 
-- Leetcode 4. Median of Two Sorted Arrays
+- Leetcode 4. Median of Two Sorted Arrays *
 
 [ans](https://www.byte-by-byte.com/median/)
 
@@ -651,8 +651,7 @@ divide(1 ‐> 2 ‐> 3 ‐> 4 ‐> 5) = 1 ‐> 2 ‐> 3, 4 ‐> 5
 Question: Given a linked list, and an input n, write a function that returns the nth-to-last element of the linked list.
 
 > Hint: two pointer
-- Leetcode 19. Remove Nth Node From End of List
-
+- Leetcode 19. Remove Nth Node From End of List v 
 
 [ans](https://www.byte-by-byte.com/nthtolastelement/)
 
