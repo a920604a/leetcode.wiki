@@ -104,7 +104,7 @@ Question: Given a boolean matrix, update it so that if any cell is true, all the
 ```
 
 - Leetcode 733. Flood Fill
-- Leetcode 73. Set Matrix Zeroes
+- Leetcode 73. Set Matrix Zeroes *
 
 [ans](https://www.byte-by-byte.com/zeromatrix/)
 
@@ -145,7 +145,7 @@ contains([1,  2,  3,  4]
 ```
 >Hint : start from 左上或右下角
 
-- Leetcode 74. Search a 2D Matrix
+- Leetcode 74. Search a 2D Matrix v
 - Leetcode 240. Search a 2D Matrix II
 
 
@@ -164,7 +164,7 @@ mergeArrays(A, B)
 A = {1,2,3,4,5,6}
 ```
 
-- Leetcode 88. Merge Sorted Array
+- Leetcode 88. Merge Sorted Array v
 
 [ans](https://www.byte-by-byte.com/mergearrays/)
 
@@ -196,8 +196,8 @@ permutations({1, 2, 3})
 ```
 >Hint : swap
 
-- Leetcode 46. Permutations
-- Leetcode 47. Permutations II
+- Leetcode 46. Permutations *
+- Leetcode 47. Permutations II *
 [ans](https://www.byte-by-byte.com/permutations/)
 
 
@@ -410,7 +410,7 @@ printReversedList(1 ‐> 2 ‐> 3)
 
 Question: Given a binary tree, write a function to determine whether the tree is balanced.
 
-- Leetcode 110. Balanced Binary Tree
+- Leetcode 110. Balanced Binary Tree v
 
 
 [ans](https://www.byte-by-byte.com/balancedtree/)
@@ -421,7 +421,7 @@ Question: Given a binary tree, write a function to determine whether the tree is
 Question: Given a binary tree, write a function to test if the tree is a binary search tree.
 
 
-- Leetcode 98. Validate Binary Search Tree
+- Leetcode 98. Validate Binary Search Tree v
 
 
 [ans](https://www.byte-by-byte.com/binarysearchtree/)
@@ -444,7 +444,7 @@ Question: Given a binary search tree, print out the elements of the tree in orde
 
 >Hint: stack
 
-- Leetcode 94. Binary Tree Inorder Traversal
+- Leetcode 94. Binary Tree Inorder Traversal v
 - Leetcode 144. Binary Tree Preorder Traversal
 - Leetcode 145. Binary Tree Postorder Traversal
 
@@ -510,7 +510,7 @@ pop() = 2
 max() = 1
 ```
 
-- Leetcode 155. Min Stack
+- Leetcode 155. Min Stack v
 
 [ans](https://www.byte-by-byte.com/maxstack/)
 
@@ -570,7 +570,7 @@ gray(1, 2) = false
 ```
 
 > Hint: (x & (x-1)) == 0
-- Leetcode 89. Gray Code
+- Leetcode 89. Gray Code *
 
 [ans](https://www.byte-by-byte.com/graycode/)
 
@@ -592,7 +592,7 @@ rotate(0b10110011100011110000111110000000, 17) =
 
 Question: Given an integer, write a function to compute the number of ones in the binary representation of the number.
 
-- Leetcode 191. Number of 1 Bits
+- Leetcode 191. Number of 1 Bits v
 
 
 [ans](https://www.byte-by-byte.com/onesinbinary/)
@@ -606,7 +606,7 @@ Question: Given a linked list, determine whether it contains a cycle.
 
 >Hint: slow-fast pointer 
 
-- Leetcode 141. Linked List Cycle
+- Leetcode 141. Linked List Cycle v
 - Leetcode 142. Linked List Cycle II
 
 [ans](https://www.byte-by-byte.com/listcycles/)
@@ -615,7 +615,7 @@ Question: Given a linked list, determine whether it contains a cycle.
 39. Random Linked List*
 Question: Given a linked list where each node has two pointers, one to the next node and one to a random node in the list, clone the linked list.
 
-- Leetcode 138. Copy List with Random Pointer
+- Leetcode 138. Copy List with Random Pointer v
 
 [ans](https://www.byte-by-byte.com/randomlinkedlist/)
 
@@ -702,7 +702,7 @@ digraph hierarchy {
 traverse(tree) = 1 2 3 4 5 6 7
 ```
 
-- Leetcode 102. Binary Tree Level Order Traversal
+- Leetcode 102. Binary Tree Level Order Traversal v
 - Leetcode 107. Binary Tree Level Order Traversal II
 
 
