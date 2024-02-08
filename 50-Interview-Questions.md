@@ -88,7 +88,7 @@ consecutive([5, 5, 3, 1]) = 1, [1], [3], or [5]
 
 ```
 
-- Leetcode 674. Longest Continuous Increasing Subsequence
+- Leetcode 674. Longest Continuous Increasing Subsequence v
 - Leetcode 523. Continuous Subarray Sum
 
 [ans](https://www.byte-by-byte.com/consecutivearray/)
@@ -103,7 +103,7 @@ Question: Given a boolean matrix, update it so that if any cell is true, all the
 [false, false, false]      [true,  false, false]
 ```
 
-- Leetcode 733. Flood Fill
+- Leetcode 733. Flood Fill v
 - Leetcode 73. Set Matrix Zeroes *
 
 [ans](https://www.byte-by-byte.com/zeromatrix/)
@@ -178,7 +178,7 @@ zeroSum({1, 2, ‐5, 1, 2, ‐1}) = [2, ‐5, 1, 2]
 
 >Hint: hash table, sum mapping index  
 
-- Leetcode 560. Subarray Sum Equals K
+- Leetcode 560. Subarray Sum Equals K *
 
 [ans](https://www.byte-by-byte.com/zerosum/)
 
@@ -641,7 +641,7 @@ divide(1 ‐> 2 ‐> 3 ‐> 4 ‐> 5) = 1 ‐> 2 ‐> 3, 4 ‐> 5
 
 ```
 
-- Leetcode 725. Split Linked List in Parts
+- Leetcode 725. Split Linked List in Parts *
 
 [ans](https://www.byte-by-byte.com/splitlinkedlist/)
 
@@ -744,7 +744,7 @@ Question: Given two strings, write a function that returns the longest common su
 longestSubstring("ABAB", "BABA") = "ABA"
 ```
 
-- Leetcode 1143. Longest Common Subsequence
+- Leetcode 1143. Longest Common Subsequence *
 
 [ans](https://www.byte-by-byte.com/longestsubstring/)
 
