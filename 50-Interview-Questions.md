@@ -74,7 +74,7 @@ dups([2, 1, 2, 1]) = [1, 2]
 ```
 
 - Leetcode 287. Find the Duplicate Number
-- Leetcode 442. Find All Duplicates in an Array
+- Leetcode 442. Find All Duplicates in an Array v
 
 [ans](https://www.byte-by-byte.com/findduplicates/)
 
@@ -115,7 +115,7 @@ Question: Given a 2D array of 1s and 0s, find the largest square  subarray of al
 Given a 2D array of 1s and 0s, find the largest square subarray of all 1s.
 ```
 
-- Leetcode 221. Maximal Square
+- Leetcode 221. Maximal Square *
 - Leetcode 1277. Count Square Submatrices with All Ones
 
 [ans](https://www.byte-by-byte.com/squaresubmatrix/)
@@ -146,7 +146,7 @@ contains([1,  2,  3,  4]
 >Hint : start from 左上或右下角
 
 - Leetcode 74. Search a 2D Matrix v
-- Leetcode 240. Search a 2D Matrix II
+- Leetcode 240. Search a 2D Matrix II v
 
 
 [ans](https://www.byte-by-byte.com/matrixsearch/)
@@ -232,7 +232,7 @@ isAnagram("ab", "ba") = true
 isAnagram("AB", "ab") = true
 ```
 
-- Leetcode 242. Valid Anagram
+- Leetcode 242. Valid Anagram v
 - Leetcode 49. Group Anagrams
 
 [ans](https://www.byte-by-byte.com/anagrams/)
@@ -321,7 +321,7 @@ lcs(4, 3) = 1
 lcs(6, 7) = 3
 ```
 
-- Leetcode 236. Lowest Common Ancestor of a Binary Treeans
+- Leetcode 236. Lowest Common Ancestor of a Binary Treeans v (Option)
 
 [ans](https://www.byte-by-byte.com/lowestcommonancestor/)
 
@@ -332,7 +332,7 @@ lcs(6, 7) = 3
 Question: Given two integers, write a function to sum the numbers without using any arithmetic operators.
 
 >Hint: xor
-- Leetcode 371. Sum of Two Integers
+- Leetcode 371. Sum of Two Integers *
 
 
 [ans](https://www.byte-by-byte.com/sum/)
@@ -399,7 +399,7 @@ printReversedList(1 ‐> 2 ‐> 3)
 2
 1
 ```
-- Leetcode 206. Reverse Linked List
+- Leetcode 206. Reverse Linked List v
 
 
 [ans](https://www.byte-by-byte.com/printreversedlist/)
@@ -430,7 +430,7 @@ Question: Given a binary tree, write a function to test if the tree is a binary 
 
 Question: Given an input amount of change x, write a function to determine the minimum number of coins required to make that amount of change.
 
-- Leetcode 322. Coin Change
+- Leetcode 322. Coin Change v
 >Hint: dp
 
 [ans](https://www.byte-by-byte.com/smallestchange/)
@@ -468,7 +468,7 @@ sort([1, 3, 2, 4]) = [1, 2, 3, 4]
 Question: Implement a LIFO stack with basic functionality (push and pop) using FIFO queues to store the data.
 
 
-- Leetcode 225. Implement Stack using Queues
+- Leetcode 225. Implement Stack using Queues v 
 - Leetcode 232. Implement Queue using Stacks
 
 [ans](https://www.byte-by-byte.com/stackfromqueues/)
@@ -485,7 +485,7 @@ palindrome(1 ‐> 2 ‐> 1) = true
 ```
 
 
-- Leetcode 234. Palindrome Linked List
+- Leetcode 234. Palindrome Linked List v
 - Leetcode 9. Palindrome Number
 - Leetcode 125. Valid Palindrome
 
@@ -525,7 +525,7 @@ Question: Given an array containing all the numbers from 1 to n except two, find
 missing([4, 2, 3]) = 1, 5
 ```
 
-- Leetcode 268. Missing Number
+- Leetcode 268. Missing Number v
 - Leetcoede 
 
 [ans](https://www.byte-by-byte.com/twomissingnumbers/)
@@ -761,7 +761,7 @@ compress(“aaabbb”) = "a3b3"
 compress(“aaabccc”) = "a3b1c3"
 ```
 
-- Leetcode 443. String Compression
+- Leetcode 443. String Compression *
 
 
 
@@ -776,7 +776,7 @@ fibonacci(5) = 5
 fibonacci(10) = 55
 ```
 
-- Leetcode 509. Fibonacci Number
+- Leetcode 509. Fibonacci Number v
 
 [ans](https://www.byte-by-byte.com/fibonacci/)
 
