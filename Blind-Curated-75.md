@@ -9,7 +9,7 @@ comments: false
 
 ## Blind Curated 75 list
 
-- *647 Palindromic Substrings (Medium) x
+- 647 Palindromic Substrings (Medium) *
 > 5. Longest Palindromic Substring
 > 214. Shortest Palindrome
 - 572 Subtree of Another Tree (Easy) v
