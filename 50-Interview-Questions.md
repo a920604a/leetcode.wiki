@@ -486,8 +486,8 @@ palindrome(1 ‐> 2 ‐> 1) = true
 
 
 - Leetcode 234. Palindrome Linked List v
-- Leetcode 9. Palindrome Number
-- Leetcode 125. Valid Palindrome
+- Leetcode 9. Palindrome Number v
+- Leetcode 125. Valid Palindrome v
 
 
 [ans](https://www.byte-by-byte.com/palindromes/)
@@ -607,7 +607,7 @@ Question: Given a linked list, determine whether it contains a cycle.
 >Hint: slow-fast pointer 
 
 - Leetcode 141. Linked List Cycle v
-- Leetcode 142. Linked List Cycle II
+- Leetcode 142. Linked List Cycle II v
 
 [ans](https://www.byte-by-byte.com/listcycles/)
 
@@ -669,8 +669,8 @@ threeSum({‐1, 0, 1, 2, ‐1, ‐4})
 [‐1, 0, 1]
 ```
 
-- Leetcode 15. 3Sum
-- Leetcode 18. 4Sum
+- Leetcode 15. 3Sum v
+- Leetcode 18. 4Sum v
 
 
 [ans](https://www.byte-by-byte.com/threesum/)
@@ -703,7 +703,7 @@ traverse(tree) = 1 2 3 4 5 6 7
 ```
 
 - Leetcode 102. Binary Tree Level Order Traversal v
-- Leetcode 107. Binary Tree Level Order Traversal II
+- Leetcode 107. Binary Tree Level Order Traversal II v
 
 
 [ans](https://www.byte-by-byte.com/treelevelorder/)
