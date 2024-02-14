@@ -56,7 +56,7 @@ Question: Given a matrix, find the path from top left to bottom right with the g
 1080
 ```
 
-- Leetcode 1594. Maximum Non Negative Product in a Matrix
+- Leetcode 1594. Maximum Non Negative Product in a Matrix *
 
 [ans](https://www.byte-by-byte.com/matrixproduct/)
 
@@ -73,7 +73,7 @@ dups([2, 1, 2, 1]) = [1, 2]
 
 ```
 
-- Leetcode 287. Find the Duplicate Number
+- Leetcode 287. Find the Duplicate Number v
 - Leetcode 442. Find All Duplicates in an Array v
 
 [ans](https://www.byte-by-byte.com/findduplicates/)
