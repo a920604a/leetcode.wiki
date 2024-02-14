@@ -89,7 +89,7 @@ consecutive([5, 5, 3, 1]) = 1, [1], [3], or [5]
 ```
 
 - Leetcode 674. Longest Continuous Increasing Subsequence v
-- Leetcode 523. Continuous Subarray Sum
+- Leetcode 523. Continuous Subarray Sum *
 
 [ans](https://www.byte-by-byte.com/consecutivearray/)
 
@@ -116,7 +116,7 @@ Given a 2D array of 1s and 0s, find the largest square subarray of all 1s.
 ```
 
 - Leetcode 221. Maximal Square *
-- Leetcode 1277. Count Square Submatrices with All Ones
+- Leetcode 1277. Count Square Submatrices with All Ones * 
 
 [ans](https://www.byte-by-byte.com/squaresubmatrix/)
 
@@ -233,7 +233,7 @@ isAnagram("AB", "ab") = true
 ```
 
 - Leetcode 242. Valid Anagram v
-- Leetcode 49. Group Anagrams
+- Leetcode 49. Group Anagrams v
 
 [ans](https://www.byte-by-byte.com/anagrams/)
 
@@ -372,7 +372,7 @@ digraph hierarchy {
 
 ```
 
-- Leetcode 426. Convert Binary Search Tree to Sorted Doubly Linked List 
+- Leetcode 426. Convert Binary Search Tree to Sorted Doubly Linked List (Premium)
 
 [ans](https://www.byte-by-byte.com/treetolist/)
 
@@ -382,8 +382,8 @@ digraph hierarchy {
 Question: Given a tree, write a function to find the length of the longest branch of nodes in increasing consecutive order.
 
 
-- Leetcode 298. Binary Tree Longest Consecutive Sequence 
-- Leetcode 549. Binary Tree Longest Consecutive Sequence II 
+- Leetcode 298. Binary Tree Longest Consecutive Sequence (Permium)
+- Leetcode 549. Binary Tree Longest Consecutive Sequence II (Permium)
 
 [ans](https://www.byte-by-byte.com/longestbranch/)
 
@@ -445,8 +445,8 @@ Question: Given a binary search tree, print out the elements of the tree in orde
 >Hint: stack
 
 - Leetcode 94. Binary Tree Inorder Traversal v
-- Leetcode 144. Binary Tree Preorder Traversal
-- Leetcode 145. Binary Tree Postorder Traversal
+- Leetcode 144. Binary Tree Preorder Traversal v
+- Leetcode 145. Binary Tree Postorder Traversal v
 
 
 
@@ -469,7 +469,7 @@ Question: Implement a LIFO stack with basic functionality (push and pop) using F
 
 
 - Leetcode 225. Implement Stack using Queues v 
-- Leetcode 232. Implement Queue using Stacks
+- Leetcode 232. Implement Queue using Stacks v
 
 [ans](https://www.byte-by-byte.com/stackfromqueues/)
 
@@ -626,7 +626,7 @@ Question: Given an unsorted linked list, write a function to remove all the dupl
 ```
 dedup(1 ‐> 2 ‐> 3 ‐> 2 ‐> 1) = 1 ‐> 2 ‐> 3
 ```
-- LeetCode 1836. Remove Duplicates From an Unsorted Linked List
+- LeetCode 1836. Remove Duplicates From an Unsorted Linked List (Premium)
 
 [ans](https://www.byte-by-byte.com/deduplinkedlist/)
 
