@@ -58,4 +58,60 @@ public:
 
 ```
 ## Fraudulent Activity Notifications
+```c++
+double median(vector<int> & window, int size){
+    int n;
+    if(size%2){
+        n = size/2;
+        for(int i=0;i<=201 ; ++i){
+            if( n- window[i]<0) return i;
+            else n-=window[i];
+        }
+    }
+    else{
+        n = size/2;
+        int a =0, b=0;
+         for(int i=0;i<=201 ; ++i){
+            if(n -window[i]>0) n-=window[i];
+            else if(n-window[i]<0 ) return i;
+            else{
+                a = i;
+                i++;
+                while(i<=201 && window[i]==0) i++;
+                b=i;
+                return (double)(a+b)/2.0;
+            }
+        }
+    }
+    return  -1;
+}
+```
 ## Merge Sort: Counting Inversions
+```c++
+void Merge(vector<int> & nums, int l, int mid, int r, long & count){
+    if(l>=r) return;
+    int i=l, j =mid+1;
+    vector<int> ret;
+    while(i<=mid && j<=r ){
+        if (nums[i] <= nums[j]){
+            ret.push_back(nums[i++]);
+        }
+        else{
+            count+=(mid-i+1);
+            ret.push_back(nums[j++]);
+        }
+    }
+    while(i<=mid) ret.push_back(nums[i++]);
+    while(j<=r) ret.push_back(nums[j++]);
+    for(int i=l;i<=r;++i) nums[i] = ret[i-l];
+    
+}
+void MergeSort(vector<int> & nums,int l,int r ,long & count){
+    if(l>=r) return;
+    int mid = l + (r-l)/2;
+    MergeSort(nums, l, mid, count);
+    MergeSort(nums, mid+1, r, count);
+    Merge(nums, l, mid, r, count);
+    
+}
+```
