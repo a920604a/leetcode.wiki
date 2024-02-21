@@ -80,6 +80,7 @@ long triplets(vector<int> a, vector<int> b, vector<int> c) {
 }
 ```
 ## Minimum Time Required
+- TLE
 ```c++
 long calMinTime(vector<long> machines, long times){
     long ret = 0;
@@ -104,6 +105,30 @@ long minTime(vector<long> machines, long goal) {
     return l;
 }
 
+```
+- prefix sum, binart search
+```c++
+long maximumSum(vector<long> a, long m) {
+    vector<long> ret;
+    long max_sum = 0;
+    long cur = 0;  
+    for (int i = 0; i < a.size(); ++i) {
+        cur = (cur + a[i]) % m; 
+        // cur     3   6   1   3   1 (7)        
+        // sum     3   6   
+        // ret     3   6
+        // select lowest number which higher than cur in array
+        auto pos = lower_bound(ret.begin(), ret.end(), cur);
+        long d = pos == ret.end() ? 0 : *pos;
+        
+        // cout<<"insert: "<<cur<<" position: "<<d<<"\t"<<(cur + m - d)%m <<endl;
+        max_sum = max(max_sum, (cur + m - d) % m);
+        // insert position
+        ret.insert(pos, cur);
+    }
+
+    return max_sum;
+}
 ```
 ## Swap Nodes [Algo]
 ## Maximum Subarray Sum
