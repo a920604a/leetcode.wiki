@@ -6,7 +6,7 @@ categories:
 comments: false
 ---
 
-## Max Min]
+## Max Min
 ```c++
 int maxMin(int k, vector<int> arr) {
     sort(arr.begin(), arr.end());
