@@ -7,11 +7,79 @@ comments: false
 ---
 
 
-
-## Swap Nodes [Algo]
 ## Hash Tables: Ice Cream Parlor
+```c++
+void whatFlavors(vector<int> cost, int money) {
+    int n = cost.size();
+    unordered_map<int,int> mp; //value map to index
+    for(int i=0;i<n;++i) {
+        if(mp.count(money - cost[i])){
+            cout<<mp[money-cost[i] ] <<" "<<i+1<<endl;
+            break;
+        }
+        mp[cost[i]] = i+1;
+    }
+}
+```
 ## Pairs
+```c++
+int pairs(int k, vector<int> arr) {
+    sort(arr.begin(), arr.end());
+    // binary search
+    int n = arr.size(), count = 0;
+    for(int i=0;i<n-1;++i){
+        int target = k+arr[i];
+        int l = i+1, r = n-1;
+        while(l<=r){
+            int mid = l+ (r-l)/2;
+            if(arr[mid]==target){
+                count++;
+                break;
+            }
+            else if(arr[mid] < target) l = mid+1;
+            else r = mid-1;
+        }
+    }
+    return count;
+}
+```
 ## Triple sum
+```c++
+int search(vector<int> & nums, int target){
+    int l= 0, r = nums.size();
+    while(l<r){
+        int mid = l+(r-l)/2;
+        if(nums[mid] == target){
+            r = mid;
+        }
+        else if(nums[mid] < target) l = mid+1;
+        else r = mid;
+    }
+    return nums[l]==target?l+1:l;
+}
+vector<int> deDeuplicate(vector<int> a){
+    unordered_set<int> s(a.begin(),a.end());
+    vector<int> t(s.begin(), s.end());
+    sort(t.begin(), t.end());
+    return t;
+}
+// Complete the triplets function below.
+long triplets(vector<int> a, vector<int> b, vector<int> c) {
+    // de-deuplicate
+    vector<int> nums1 = deDeuplicate(a);
+    vector<int> nums2 = deDeuplicate(b);
+    vector<int> nums3 = deDeuplicate(c);
+    long count =0 ;
+    for(int i=0;i<nums2.size() ; ++i){
+        // binary search  find the number of lower and equal than b[i]
+        int j = (int)search(nums1, nums2[i]);
+        int k = (int)search(nums3, nums2[i]);
+        count += (double)j*k;
+    }
+    return count;
+}
+```
+## Swap Nodes [Algo]
 ## Minimum Time Required
 ## Maximum Subarray Sum
 ## Making Candies
