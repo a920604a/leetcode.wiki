@@ -2,8 +2,8 @@
 
 - [Dictionaries and Hashmaps](HackerRank‐Dictionaries-and-Hashmaps)
 - [Sorting](HackerRank‐Sorting)
-- [Greedy Algorithms](HackerRank‐GreedyAlgorithms)
 - [Search](HackerRank‐Search)
+- [Greedy Algorithms](HackerRank‐GreedyAlgorithms)
 - [Dynamic Programming](HackerRank‐Dynamic-Programming)
 - [Stacks and Queues](HackerRank‐Stacks-and-Queuess)
 - [Graphs](HackerRank‐Graphs)
