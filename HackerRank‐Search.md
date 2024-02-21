@@ -80,7 +80,6 @@ long triplets(vector<int> a, vector<int> b, vector<int> c) {
 }
 ```
 ## Minimum Time Required
-- TLE
 ```c++
 long calMinTime(vector<long> machines, long times){
     long ret = 0;
@@ -106,6 +105,39 @@ long minTime(vector<long> machines, long goal) {
 }
 
 ```
+## Swap Nodes [Algo]
+## Maximum Subarray Sum
+- TLE
+```c++
+void traverse(vector<long> &a, vector<int> & path , int start, long &ret, long m){
+    long sum = 0;
+    for(long t:path){
+        sum+=t;
+        // cout<<t<<" ";
+    }
+    // cout<<endl;
+    ret = max(ret, sum%m);
+    
+    if(start == a.size()) return;
+   
+    path.push_back(a[start]);
+    traverse(a, path, start+1, ret, m);
+    path.pop_back();
+    
+    
+    
+}
+long maximumSum(vector<long> a, long m) {
+    long ret = 0;
+    int n = a.size();
+    // sub array
+    //  3   3   2   2   5
+    vector<int> path;
+    for(int i=0;i<a.size() ;++i)
+        traverse(a, path, i, ret, m);
+    return ret;
+}
+```
 - prefix sum, binary search
 ```c++
 long maximumSum(vector<long> a, long m) {
@@ -130,6 +162,4 @@ long maximumSum(vector<long> a, long m) {
     return max_sum;
 }
 ```
-## Swap Nodes [Algo]
-## Maximum Subarray Sum
 ## Making Candies
