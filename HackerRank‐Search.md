@@ -106,7 +106,7 @@ long minTime(vector<long> machines, long goal) {
 }
 
 ```
-- prefix sum, binart search
+- prefix sum, binary search
 ```c++
 long maximumSum(vector<long> a, long m) {
     vector<long> ret;
