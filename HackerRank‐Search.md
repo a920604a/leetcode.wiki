@@ -79,7 +79,32 @@ long triplets(vector<int> a, vector<int> b, vector<int> c) {
     return count;
 }
 ```
-## Swap Nodes [Algo]
 ## Minimum Time Required
+```c++
+long calMinTime(vector<long> machines, long times){
+    long ret = 0;
+    for(long n:machines){
+        ret+=(times/n);
+    }
+    return ret;
+}
+// Complete the minTime function below.
+long minTime(vector<long> machines, long goal) {
+    long l = 0, r= 0;
+    for(long a:machines) r = max(r, a);
+    r*=goal;
+    while(l<r){
+        long mid = l + (r-l)/2;
+        long val = calMinTime(machines, mid);
+        // cout<<l<<" "<<r<<"\t spend time: "<<mid<<"\tcost: "<<val<<" "<<goal<<endl;
+        if(val == goal) r=mid;
+        else if(val > goal) r = mid;
+        else l = mid+1;
+    }
+    return l;
+}
+
+```
+## Swap Nodes [Algo]
 ## Maximum Subarray Sum
 ## Making Candies
