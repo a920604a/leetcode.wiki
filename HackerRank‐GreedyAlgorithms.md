@@ -79,3 +79,4 @@ int getMinimumCost(int k, vector<int> c) {
     return ret;
 }
 ```
+## Reverse Shuffle Merge
