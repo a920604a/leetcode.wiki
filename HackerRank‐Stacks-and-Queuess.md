@@ -56,3 +56,21 @@ class MyQueue {
         }
 };
 ```
+## Largest Rectangle
+```c++
+long largestRectangle(vector<int> h) {
+    long ret = 0;
+    stack<int> sta;
+    h.push_back(0);
+    for(int i=0;i<h.size() ; ++i){
+        while(!sta.empty() && h[sta.top()] >= h[i]){
+            int t = sta.top(); sta.pop();
+            if(!sta.empty())
+                ret = max( ret, (long)(i-sta.top()-1)*h[t]);
+            else ret = max(ret, (long)i*h[t]);
+        }
+        sta.push(i);
+    }
+    return ret;
+}
+```
