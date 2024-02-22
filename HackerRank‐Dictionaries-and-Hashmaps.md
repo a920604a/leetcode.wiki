@@ -173,3 +173,5 @@ vector<int> freqQuery(vector<vector<int>> queries) {
 ### analysis
 - time complexity `O(n)`
 - space complexity `O(n)`
+
+## Sherlock
