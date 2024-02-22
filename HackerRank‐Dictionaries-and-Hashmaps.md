@@ -10,7 +10,6 @@ comments: false
 ## Hash Tables: Ransom Note
 字典的使用
 
-### python solution
 ```python
 def checkMagazine(magazine, note):
     # Write your code here
@@ -25,7 +24,6 @@ def checkMagazine(magazine, note):
             mp[word]-=1
     print("Yes")
 ```
-### c++ solution
 ```c++
 void checkMagazine(vector<string> magazine, vector<string> note) {
     unordered_map<string, int> mp;
@@ -49,8 +47,6 @@ void checkMagazine(vector<string> magazine, vector<string> note) {
 ## Two Strings
 
 
-### python solution
-
 ```python
 def twoStrings(s1, s2):
     # Write your code here
@@ -62,7 +58,6 @@ def twoStrings(s1, s2):
             return "YES"
     return "NO"
 ```
-### c++ solution
 ```c++
 string twoStrings(string s1, string s2) {
     unordered_set<char> s;
@@ -104,7 +99,6 @@ long countTriplets(vector<long> arr, long r) {
 
 ## Frequency Queries
 需要兩組字典
-### python solution
 ```python
 def freqQuery(queries):
     freq = dict()
