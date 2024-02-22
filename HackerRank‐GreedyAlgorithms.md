@@ -46,3 +46,36 @@ int luckBalance(int k, vector<vector<int>> contests) {
 }
 
 ````
+
+## Minimum Absolute Difference in an Array
+```c++
+int minimumAbsoluteDifference(vector<int> arr) {
+    sort(arr.begin(), arr.end());
+    int ret = INT_MAX;
+    for(int i=1;i<arr.size() ; ++i){
+        ret = min(ret, abs(arr[i] - arr[i-1]));
+    }
+    return ret;
+}
+```
+
+## Greedy Florist
+```c++
+int getMinimumCost(int k, vector<int> c) {
+    int n = c.size();
+    sort(c.begin(), c.end());
+    int ret = 0, times = 1;
+    int cur=k;
+    for(int i=n-1;i>-1 ; i--){
+        if(cur>0){
+            ret+=times*c[i];
+            cur--;
+        }
+        if(cur==0){
+            cur = k;
+            times++;
+        }
+    }
+    return ret;
+}
+```
