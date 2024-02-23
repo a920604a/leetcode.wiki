@@ -39,4 +39,29 @@ int stepPerms(int n) {
 }
 ```
 
-## 
+## Recursive Digit Sum
+```c++
+int super_digit(int n){
+    while(n>=10){
+        int cur = 0;
+        while(n){
+            cur+=n%10;
+            n/=10;
+        }
+        n=cur;
+    }
+    
+    return n;
+ }
+
+int superDigit(string n, int k) {
+    int total;
+    k%=9;
+    int sum=0;
+    for(char c:n) sum+=c-'0';
+    while(k--){
+        total+=sum;
+    }
+    return super_digit(total);
+}
+```
