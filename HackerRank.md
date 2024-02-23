@@ -6,7 +6,6 @@
 - [Greedy Algorithms](HackerRank‐GreedyAlgorithms)
 - [Dynamic Programming](HackerRank‐Dynamic-Programming)
 - [Stacks and Queues](HackerRank‐Stacks-and-Queuess)
-- [Graphs](HackerRank‐Graphs)
 - [Trees](HackerRank‐Trees)
 - [Recursion and Backtracking](HackerRank‐Recursion-and-Backtracking)
 - [Miscellaneous](HackerRank‐Miscellaneous)
@@ -14,3 +13,4 @@
 - [Arrays](HackerRank‐Arrays)
 - [Greedy Algorithms](HackerRank‐String-Manipulation)
 - [Greedy Linked Lists](HackerRank‐Linked-Lists)
+- [Graphs](HackerRank‐Graphs)
