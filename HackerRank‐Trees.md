@@ -41,3 +41,32 @@ Node *lca(Node *root, int v1,int v2) {
         return check(root, mn, mx);
 	}
 ```
+## Tree: Huffman Decoding
+```c++
+
+void decode_huff(node * root, string s) {
+    string ret ;
+    int i =0;
+    while(i<s.size()){
+        node * p =root;
+        while(p){
+            if(i<s.size() && p->right &&s[i]=='1'){
+                i++;
+                p=p->right;
+            }
+            else if(i<s.size() && p->left && s[i]=='0'){
+                i++;
+                p=p->left;
+            }   
+            if(!p->left && !p->right){
+                 ret+= p->data;
+                 break;
+            }
+        }
+    }
+    cout<<ret<<endl;
+}
+
+```
+
+## Balanced Forest
