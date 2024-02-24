@@ -35,6 +35,51 @@ int alternatingCharacters(string s) {
 ```
 ## Sherlock and the Valid String
 ## Special String Again
+```c++
+long substrCount(int n, string s) {
+    //      a   s   a   s   d
+    //a     1   0   1   0   0
+    //s         1   0   1   0
+    //a             1   0   0
+    //s                 1   0
+    //d                     1
+    
+    //      a   b   c   b   a   b   a
+    //a     1   0   0   0   0   0   0
+    //b         1   0   1   0   0   0
+    //c             1   0   0   0   0
+    //b                 1   0   1   0
+    //a                     1   0   1
+    //b                         1   0
+    //a                             1
+    
+    //      a   a   a   a   
+    //a     1   1   1   1
+    //a         1   1   1
+    //a             1   1 
+    //a                 1
+
+    long count =n;
+    for(long i=0;i<n;++i){
+        long diff = -1;
+        for(long j=i+1;j<n;++j){
+            if(s[i] == s[j]){
+                if(diff==-1) count++; // aa..
+                else if(j-diff == diff - i){
+                    count++;
+                    break;
+                }
+            }
+            else{
+                if(diff==-1) diff=j;
+                else break;
+            }
+        }
+    }
+    return count;
+}
+
+```
 ## Common Child
 ```c++
 int commonChild(string s1, string s2) {
