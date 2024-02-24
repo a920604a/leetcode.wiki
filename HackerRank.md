@@ -12,5 +12,5 @@
 - [Miscellaneous](HackerRank‐Miscellaneous)
 - [Arrays](HackerRank‐Arrays)
 - [String-Manipulation](HackerRank‐String-Manipulation)
-- [Greedy Linked Lists](HackerRank‐Linked-Lists)
+- [Linked Lists](HackerRank‐Linked-Lists)
 - [Graphs](HackerRank‐Graphs)
