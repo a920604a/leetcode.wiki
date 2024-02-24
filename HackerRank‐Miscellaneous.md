@@ -67,3 +67,54 @@ vector<int> maxXor(vector<int> arr, vector<int> queries) {
     return ret;
 }
 ```
+
+## Friend Circle Queries
+```c++
+class UF{
+private:
+    unordered_map<int, int> parent, size;
+    int maxCount = 0;
+public:
+    void set(int n){
+        if(parent[n]) return;
+        parent[n]=-1;
+        size[n]=1;
+    }
+    int find(int x){
+        while(parent[x]!=-1){
+            x = parent[x];
+        }
+        return x;
+    }
+    void unionSet(int p, int q){
+        int pRoot = find(p);
+        int qRoot = find(q);
+        if(pRoot == qRoot) return;
+        if(size[pRoot] >= size[qRoot]){
+            parent[qRoot] = pRoot;
+            size[pRoot] +=size[qRoot];
+            maxCount = max(maxCount, size[pRoot]);
+        }
+        else{
+            parent[pRoot] = qRoot;
+            size[qRoot] +=size[pRoot];
+            maxCount = max(maxCount, size[qRoot]);
+        }
+    }
+    int getmaxCount(){
+        return maxCount;
+    }
+};
+vector<int> maxCircle(vector<vector<int>> queries) {
+    UF * uf= new UF();
+    vector<int> ret;
+    for(vector<int> q:queries){
+        uf->set(q[0]);
+        uf->set(q[1]);
+        uf->unionSet(q[0], q[1]);
+        ret.push_back(uf->getmaxCount());
+    }
+    return ret;
+}
+
+```
