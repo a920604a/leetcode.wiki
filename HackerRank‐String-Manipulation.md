@@ -35,6 +35,7 @@ int alternatingCharacters(string s) {
 ```
 ## Sherlock and the Valid String
 ## Special String Again
+## Common Child
 ```c++
 int commonChild(string s1, string s2) {
     //      s   a   l   l   y
@@ -55,4 +56,3 @@ int commonChild(string s1, string s2) {
     return dp[n][m];
 }
 ```
-## Common Child
