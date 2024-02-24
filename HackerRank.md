@@ -11,6 +11,6 @@
 - [Recursion and Backtracking](HackerRank‐Recursion-and-Backtracking)
 - [Miscellaneous](HackerRank‐Miscellaneous)
 - [Arrays](HackerRank‐Arrays)
-- [Greedy Algorithms](HackerRank‐String-Manipulation)
+- [String-Manipulation](HackerRank‐String-Manipulation)
 - [Greedy Linked Lists](HackerRank‐Linked-Lists)
 - [Graphs](HackerRank‐Graphs)
