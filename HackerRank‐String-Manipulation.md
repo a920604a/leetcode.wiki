@@ -34,6 +34,30 @@ int alternatingCharacters(string s) {
 }
 ```
 ## Sherlock and the Valid String
+```c++
+string isValid(string s) {
+    unordered_map<char,int> mp;
+    for(char c:s) mp[c]++;
+    vector<int> vec;
+    for(auto it = mp.begin(); it!=mp.end() ; ++it) vec.push_back(it->second);
+    sort(vec.begin(), vec.end());
+    
+    int med = vec[vec.size()/2];
+    cout<<med<<endl;
+    // 111122222, NO
+    //  22222223 , YES
+    int first = 1;
+    for(auto it=mp.begin() ; it!=mp.end() ; ++it){
+        cout<<it->first<<": "<<it->second<<endl;
+        if(it->second == med+1 || it->second == med-1) { // 111122222
+            first-=1; 
+            if(first<0) return "NO"; // 22222223
+        }
+        else if(it->second > med+1) return "NO";  
+    }
+    return "YES";
+}
+```
 ## Special String Again
 ```c++
 long substrCount(int n, string s) {
