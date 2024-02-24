@@ -1,5 +1,6 @@
 
 
+- [Warm-up Challenges](HackerRank‐Warm-up-Challenges)
 - [Dictionaries and Hashmaps](HackerRank‐Dictionaries-and-Hashmaps)
 - [Sorting](HackerRank‐Sorting)
 - [Search](HackerRank‐Search)
@@ -9,7 +10,6 @@
 - [Trees](HackerRank‐Trees)
 - [Recursion and Backtracking](HackerRank‐Recursion-and-Backtracking)
 - [Miscellaneous](HackerRank‐Miscellaneous)
-- [Warm-up Challenges](HackerRank‐Warm-up-Challenges)
 - [Arrays](HackerRank‐Arrays)
 - [Greedy Algorithms](HackerRank‐String-Manipulation)
 - [Greedy Linked Lists](HackerRank‐Linked-Lists)
