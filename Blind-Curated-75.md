@@ -9,10 +9,10 @@ comments: false
 
 ## Blind Curated 75 list
 
-- 647 Palindromic Substrings (Medium) *
+- 647 Palindromic Substrings (Medium) * *
 > 5. Longest Palindromic Substring
 > 214. Shortest Palindrome
-- 572 Subtree of Another Tree (Easy) v
+- 572 Subtree of Another Tree (Easy) v *
 - *435 Non-overlapping Intervals (Medium) *
 - *424 Longest Repeating Character Replacement (Medium) *
 - *417 Pacific Atlantic Water Flow (Medium)  x
