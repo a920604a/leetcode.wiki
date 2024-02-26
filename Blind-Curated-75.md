@@ -23,19 +23,19 @@ comments: false
 > 692. Top K Frequent Words 
 - 338 Counting Bits (Easy) v v
 > 191. Number of 1 Bits
-- 322 Coin Change (Medium) v
+- 322 Coin Change (Medium) v v
 > *983. Minimum Cost For Tickets
-- 300 Longest Increasing Subsequence (Medium) v (Option: Binary Search)
-- *297 Serialize and Deserialize Binary Tree (Hard) *
-- 295 Find Median from Data Stream (Hard) *
+- 300 Longest Increasing Subsequence (Medium) v v (Option: Binary Search *)
+- 297 Serialize and Deserialize Binary Tree (Hard) * *
+- 295 Find Median from Data Stream (Hard) * *
 > *480. Sliding Window Median
-- 268 Missing Number (Easy) v
-> 136. Single Number v
-> 287. Find the Duplicate Number *
-> 41. First Missing Positive *
+- 268 Missing Number (Easy) v v
+> 136. Single Number v v
+> 287. Find the Duplicate Number * v
+> 41. First Missing Positive * *
 > 645. Set Mismatch
 > 448. Find All Numbers Disappeared in an Array
-- 242 Valid Anagram (Easy) v
+- 242 Valid Anagram (Easy) v v
 > 49. Group Anagrams v
 > 438. Find All Anagrams in a String
 - 238 Product of Array Except Self (Medium) v
