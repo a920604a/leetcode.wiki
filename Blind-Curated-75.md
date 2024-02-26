@@ -45,15 +45,14 @@ comments: false
 > 236. Lowest Common Ancestor of a Binary Tree v
 - 230 Kth Smallest Element in a BST (Medium) v v
 > 94. Binary Tree Inorder Traversal  v
-> *671. Second Minimum Node In a Binary Tree
-- 226 Invert Binary Tree (Easy) v
-- 217 Contains Duplicate (Easy) v
-> 219 Contains Duplicate II
-> 220 Contains Duplicate III
-> *220. Contains Duplicate III
-- 213 House Robber II (Medium) v
-> 198. House Robber v
-> *337. House Robber III *
+> 671. Second Minimum Node In a Binary Tree  v
+- 226 Invert Binary Tree (Easy) v v
+- 217 Contains Duplicate (Easy) v v
+> 219 Contains Duplicate II v
+> 220 Contains Duplicate III x 
+- 213 House Robber II (Medium) v v
+> 198. House Robber v v
+> 337. House Robber III * v
 - *212 Word Search II (Hard) *
 > *980. Unique Paths III
 - *211 Design Add and Search Words Data Structure (Medium) *
