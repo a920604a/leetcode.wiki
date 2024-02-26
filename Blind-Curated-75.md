@@ -38,13 +38,13 @@ comments: false
 - 242 Valid Anagram (Easy) v v
 > 49. Group Anagrams v
 > 438. Find All Anagrams in a String
-- 238 Product of Array Except Self (Medium) v
+- 238 Product of Array Except Self (Medium) v v
 > 42. Trapping Rain Water
 > 152. Maximum Product Subarray
-- 235. Lowest Common Ancestor of a Binary Search Tree (Medium) v
-> 236. Lowest Common Ancestor of a Binary Tree
-- 230 Kth Smallest Element in a BST (Medium) v
-> 94. Binary Tree Inorder Traversal
+- 235. Lowest Common Ancestor of a Binary Search Tree (Medium) v v
+> 236. Lowest Common Ancestor of a Binary Tree v
+- 230 Kth Smallest Element in a BST (Medium) v v
+> 94. Binary Tree Inorder Traversal  v
 > *671. Second Minimum Node In a Binary Tree
 - 226 Invert Binary Tree (Easy) v
 - 217 Contains Duplicate (Easy) v
