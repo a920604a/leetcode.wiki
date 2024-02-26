@@ -72,6 +72,6 @@ public:
     - time complexity `O(nlogK)`
     - space complexity `O(n)`
 - option 2
-    - time complexity `O(n)`
-    - space complexity `O(n)`
+    - time complexity `O(n+m)` n是數組中的元素個數，m是哈希表中不同元素的個數
+    - space complexity `O(n+m+k)`
     
