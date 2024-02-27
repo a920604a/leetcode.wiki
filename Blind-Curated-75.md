@@ -54,10 +54,10 @@ comments: false
 > 198. House Robber v v
 > 337. House Robber III * v
 - 212 Word Search II (Hard) * *
-> *980. Unique Paths III
-- *211 Design Add and Search Words Data Structure (Medium) *
-- 208 Implement Trie (Prefix Tree) (Medium) *
-> *211 Design Add and Search Words Data Structure (Medium)
+> 980. Unique Paths III x
+- 211 Design Add and Search Words Data Structure (Medium) * *
+- 208 Implement Trie (Prefix Tree) (Medium) * v
+> 211 Design Add and Search Words Data Structure (Medium) *
 > *648. Replace Words
 > *676. Implement Magic Dictionary
 - *207 Course Schedule (Medium) x
