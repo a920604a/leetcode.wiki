@@ -53,7 +53,7 @@ comments: false
 - 213 House Robber II (Medium) v v
 > 198. House Robber v v
 > 337. House Robber III * v
-- *212 Word Search II (Hard) *
+- 212 Word Search II (Hard) * *
 > *980. Unique Paths III
 - *211 Design Add and Search Words Data Structure (Medium) *
 - 208 Implement Trie (Prefix Tree) (Medium) *
@@ -145,7 +145,7 @@ comments: false
 > 94. Binary Tree Inorder Traversal v
 > 501. Find Mode in Binary Search Tree v
 - 91 Decode Ways (Medium) *
-- 79 Word Search (Medium) * 
+- 79 Word Search (Medium) * v
 > *212. Word Search II *
 - 76 Minimum Window Substring (Hard) *
 > 209 Minimum Size Subarray Sum v
