@@ -52,22 +52,11 @@ int jumpingOnClouds(vector<int> c) {
 ```
 ## Repeated String
 ```c++
-int count(string s){
-    int ret=0;
-    for(char c:s) ret+=c=='a';
-    return ret;
-}
 long repeatedString(string s, long n) {
-    long ret = 0;
-    int len=count(s);
-    int size =s.size();
-    if(n>size){
-        ret+= len*(n/size);
-    }
-    n =n%size;
-    for(int i=0;i<n;++i){
-        ret+=s[i]=='a';
-    }
-    return ret;
+    long count =0, f=0;
+    for(char c:s) f+=(c=='a');
+    count+=n/s.size()*f;
+    for(int i=0;i<n%s.size() ; ++i) count+=(s[i]=='a');
+    return count;
 }
 ```
