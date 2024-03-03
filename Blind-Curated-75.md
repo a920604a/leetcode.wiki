@@ -58,8 +58,8 @@ comments: false
 - 211 Design Add and Search Words Data Structure (Medium) * *
 - 208 Implement Trie (Prefix Tree) (Medium) * v
 > 211 Design Add and Search Words Data Structure (Medium) *
-> *648. Replace Words
-> *676. Implement Magic Dictionary
+> 648. Replace Words v
+> 676. Implement Magic Dictionary *
 - *207 Course Schedule (Medium) x
 - 206 Reverse Linked List (Easy) *
 > 92. Reverse Linked List II
