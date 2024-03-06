@@ -59,46 +59,43 @@ public:
 ```
 ## Fraudulent Activity Notifications
 ```c++
-double median(vector<int> & window, int size){
-    int n;
-    if(size%2){
-        n = size/2;
-        for(int i=0;i<=201 ; ++i){
-            if( n- window[i]<0) return i;
-            else n-=window[i];
+double median(vector<int> &window, int size){
+    if(size%2==0){
+        int l=0, r=0;
+        int cur = size/2;
+        for(int i=0;i<201 ; ++i){
+            if(cur - window[i]==0){
+                l = i;
+                i++;
+                while(i<201 && window[i]==0) i++;
+                return (double)(l+i)/2.0;
+                
+            }
+            else if(cur - window[i] > 0) cur-=window[i];
+            else if(cur - window[i] < 0) return i;
         }
     }
     else{
-        n = size/2;
-        int a =0, b=0;
-         for(int i=0;i<=201 ; ++i){
-            if(n -window[i]>0) n-=window[i];
-            else if(n-window[i]<0 ) return i;
-            else{
-                a = i;
-                i++;
-                while(i<=201 && window[i]==0) i++;
-                b=i;
-                return (double)(a+b)/2.0;
-            }
+        int a = size/2;
+        for(int i=0;i<201 ;++i){
+            if(a-window[i]<0) return i;
+            else a-=window[i];
         }
     }
-    return  -1;
+    return -1;
 }
 int activityNotifications(vector<int> expenditure, int d) {
-    vector<int> window(201,0);
-    int ret = 0;
-    for(int i=0;i<d;++i) window[expenditure[i]]++;
+    vector<int> windows(201, 0);
+    int count =0;
+    for(int i=0;i<d;++i) windows[expenditure[i]]++;
     for(int i=d;i<expenditure.size() ; ++i){
-        double med = median(window, d);
-        
-        if(med*2 <= expenditure[i]) ret+=1;
-        cout<<med<<" "<<expenditure[i]<<endl;
-        window[expenditure[i-d]]--;
-        
-        window[expenditure[i]]++;
+        double med = median(windows, d);
+        if(expenditure[i] >= 2*med) count++;
+        // update windows
+        windows[expenditure[i]]++;
+        windows[expenditure[i-d]]--;
     }
-    return ret;
+    return count;
 }
 ```
 ## Merge Sort: Counting Inversions
