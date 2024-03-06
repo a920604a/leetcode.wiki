@@ -74,7 +74,7 @@ string twoStrings(string s1, string s2) {
 
 
 
-## Count Triplets
+## Count Triplets *
 需要兩組字典，分別紀錄 過去及未來的 數字出現頻率。
 ```c++
 long countTriplets(vector<long> arr, long r) {
@@ -174,7 +174,7 @@ vector<int> freqQuery(vector<vector<int>> queries) {
 - time complexity `O(n)`
 - space complexity `O(n)`
 
-## Sherlock
+## Sherlock *
 ```c++
 int sherlockAndAnagrams(string s) {
     int count = 0, n=s.size();
