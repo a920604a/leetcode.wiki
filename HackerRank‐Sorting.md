@@ -57,7 +57,7 @@ public:
 };
 
 ```
-## Fraudulent Activity Notifications
+## Fraudulent Activity Notifications *
 ```c++
 double median(vector<int> &window, int size){
     if(size%2==0){
@@ -98,7 +98,7 @@ int activityNotifications(vector<int> expenditure, int d) {
     return count;
 }
 ```
-## Merge Sort: Counting Inversions
+## Merge Sort: Counting Inversions *
 ```c++
 void Merge(vector<int> & nums, int l, int mid, int r, long & count){
     if(l>=r) return;
