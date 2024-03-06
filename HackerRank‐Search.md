@@ -22,6 +22,7 @@ void whatFlavors(vector<int> cost, int money) {
 }
 ```
 ## Pairs
+binary search
 ```c++
 int pairs(int k, vector<int> arr) {
     sort(arr.begin(), arr.end());
@@ -39,6 +40,18 @@ int pairs(int k, vector<int> arr) {
             else if(arr[mid] < target) l = mid+1;
             else r = mid-1;
         }
+    }
+    return count;
+}
+```
+hash table
+```c++
+int pairs(int k, vector<int> arr) {
+    unordered_map<int,int> mp;
+    int count =0;
+    for(int a:arr) mp[a]++;
+    for(int a:arr){
+        if(mp.count(a+k)) count+=mp[a+k];
     }
     return count;
 }
