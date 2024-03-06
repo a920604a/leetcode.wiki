@@ -85,6 +85,21 @@ double median(vector<int> & window, int size){
     }
     return  -1;
 }
+int activityNotifications(vector<int> expenditure, int d) {
+    vector<int> window(201,0);
+    int ret = 0;
+    for(int i=0;i<d;++i) window[expenditure[i]]++;
+    for(int i=d;i<expenditure.size() ; ++i){
+        double med = median(window, d);
+        
+        if(med*2 <= expenditure[i]) ret+=1;
+        cout<<med<<" "<<expenditure[i]<<endl;
+        window[expenditure[i-d]]--;
+        
+        window[expenditure[i]]++;
+    }
+    return ret;
+}
 ```
 ## Merge Sort: Counting Inversions
 ```c++
