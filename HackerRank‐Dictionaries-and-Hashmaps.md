@@ -175,3 +175,24 @@ vector<int> freqQuery(vector<vector<int>> queries) {
 - space complexity `O(n)`
 
 ## Sherlock
+```c++
+int sherlockAndAnagrams(string s) {
+    int count = 0, n=s.size();
+    unordered_map<string,int> mp; 
+    for(int i=0;i<n;++i){
+        for(int j=i;j<n;++j){ 
+            string tmp = s.substr(i,j-i+1);
+            sort(tmp.begin(), tmp.end());
+            mp[tmp]++;
+        }
+    }
+    for(auto m:mp){
+        if(m.second > 1 ) count += (long)(m.second)*(m.second -1 )/2;
+    }
+    return count;
+}
+```
+### analysis
+- time complexity ` O(n^3 log n)`
+- space complexity `O(n^2)`
+
