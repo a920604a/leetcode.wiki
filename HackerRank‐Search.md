@@ -101,7 +101,7 @@ long triplets(vector<int> a, vector<int> b, vector<int> c) {
 
 }
 ```
-## Minimum Time Required
+## Minimum Time Required *
 ```c++
 long calMinTime(vector<long> machines, long times){
     long ret = 0;
