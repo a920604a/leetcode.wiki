@@ -56,40 +56,49 @@ int pairs(int k, vector<int> arr) {
     return count;
 }
 ```
-## Triple sum
+## Triple sum *
 ```c++
-int search(vector<int> & nums, int target){
-    int l= 0, r = nums.size();
-    while(l<r){
+vector<int> deDuplicate(vector<int> arr){
+    vector<int> ret;
+    // assume arr is sorted
+    ret.push_back(arr[0]);
+    for(int i=1; i<arr.size() ;++i){
+        if(arr[i] == ret.back()) continue;
+        ret.push_back(arr[i]);
+    }
+    return ret;
+}
+int FindTheMaxPos(vector<int> &nums, int target){
+    int l =0, r = nums.size()-1;
+    int ret = -1;
+    while(l<=r){
         int mid = l+(r-l)/2;
         if(nums[mid] == target){
-            r = mid;
+            ret = mid;
+            l=mid+1;
         }
         else if(nums[mid] < target) l = mid+1;
-        else r = mid;
+        else r = mid-1;
     }
-    return nums[l]==target?l+1:l;
-}
-vector<int> deDeuplicate(vector<int> a){
-    unordered_set<int> s(a.begin(),a.end());
-    vector<int> t(s.begin(), s.end());
-    sort(t.begin(), t.end());
-    return t;
+    return l;
 }
 // Complete the triplets function below.
 long triplets(vector<int> a, vector<int> b, vector<int> c) {
-    // de-deuplicate
-    vector<int> nums1 = deDeuplicate(a);
-    vector<int> nums2 = deDeuplicate(b);
-    vector<int> nums3 = deDeuplicate(c);
-    long count =0 ;
-    for(int i=0;i<nums2.size() ; ++i){
-        // binary search  find the number of lower and equal than b[i]
-        int j = (int)search(nums1, nums2[i]);
-        int k = (int)search(nums3, nums2[i]);
-        count += (double)j*k;
+    
+    long count = 0;
+    int lb=0;
+    sort(a.begin(),a.end());
+    sort(b.begin(), b.end());
+    sort(c.begin(), c.end());
+    vector<int> arr = deDuplicate(a), brr = deDuplicate(b), crr = deDuplicate(c);
+    while(lb<brr.size()){
+       int ret = FindTheMaxPos(arr, brr[lb]);
+       int ret2 = FindTheMaxPos(crr, brr[lb]);
+       count+=(long)ret*ret2;
+       lb++;  
     }
     return count;
+
 }
 ```
 ## Minimum Time Required
