@@ -26,7 +26,7 @@ string isBalanced(string s) {
 
 ```
 
-## Queues: A Tale of Two Stacks
+## Queues: A Tale of Two Stacks *
 ```c++
 class MyQueue {
     public:
@@ -56,7 +56,7 @@ class MyQueue {
         }
 };
 ```
-## Largest Rectangle
+## Largest Rectangle *
 ```c++
 long largestRectangle(vector<int> h) {
     long ret = 0;
@@ -65,8 +65,7 @@ long largestRectangle(vector<int> h) {
     for(int i=0;i<h.size() ; ++i){
         while(!sta.empty() && h[sta.top()] >= h[i]){
             int t = sta.top(); sta.pop();
-            if(!sta.empty())
-                ret = max( ret, (long)(i-sta.top()-1)*h[t]);
+            if(!sta.empty()) ret = max( ret, (long)(i-sta.top()-1)*h[t]);
             else ret = max(ret, (long)i*h[t]);
         }
         sta.push(i);
