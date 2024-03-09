@@ -128,7 +128,7 @@ long minTime(vector<long> machines, long goal) {
 
 ```
 ## Swap Nodes [Algo]
-## Maximum Subarray Sum
+## Maximum Subarray Sum * 
 - TLE
 ```c++
 void traverse(vector<long> &a, vector<int> & path , int start, long &ret, long m){
@@ -162,26 +162,46 @@ long maximumSum(vector<long> a, long m) {
 ```
 - prefix sum, binary search
 ```c++
-long maximumSum(vector<long> a, long m) {
-    vector<long> ret;
-    long max_sum = 0;
-    long cur = 0;  
-    for (int i = 0; i < a.size(); ++i) {
-        cur = (cur + a[i]) % m; 
-        // cur     3   6   1   3   1 (7)        
-        // sum     3   6   
-        // ret     3   6
-        // select lowest number which higher than cur in array
-        auto pos = lower_bound(ret.begin(), ret.end(), cur);
-        long d = pos == ret.end() ? 0 : *pos;
-        
-        // cout<<"insert: "<<cur<<" position: "<<d<<"\t"<<(cur + m - d)%m <<endl;
-        max_sum = max(max_sum, (cur + m - d) % m);
-        // insert position
-        ret.insert(pos, cur);
+long getPosition(vector<long> & nums, long target){
+    //  3, insert 6 => 1
+    //  3   6 insert 1 => 0
+    //  1   3   6 insert 3 => 1
+    //  1   3   3   6 insert 1=> 0
+    
+    //  1   insert 5 => 1
+    //  1   5 insert 9 => 2
+    // if(nums.empty()) return 0;
+    int  l=0, r= nums.size();
+    while (l<r) {
+        int mid = l + (r-l)/2;
+        if(nums[mid] >= target) r=mid;
+        else if(nums[mid] < target) l = mid + 1;
     }
-
-    return max_sum;
+    return l;
 }
+long maximumSum(vector<long> a, long m) {
+    //  7
+    //  3   3   2   2   5
+    //c 3   6   1   3   1
+    //p 0   1   0   1   0
+    //d 0   0   3   3   1
+    //r 3   
+    //  3   6
+    //  1   3   6
+    //  1   3   3   6
+    //  1   1   3   3   6
+    
+    long cur = 0, ret=0;
+    vector<long> vec;
+    for(int i=0;i<a.size() ; ++i){
+        cur = (cur+a[i]) %m;
+        long pos = getPosition(vec, cur);
+        long d = pos == vec.size() ? 0 : vec[pos];
+        vec.insert(vec.begin()+pos,cur);
+        ret = max(ret, (cur+m-d)%m);
+    }
+    return ret;
+}
+
 ```
 ## Making Candies
