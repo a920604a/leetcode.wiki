@@ -10,15 +10,9 @@ comments: false
 ```c++
 int maxMin(int k, vector<int> arr) {
     sort(arr.begin(), arr.end());
-    int n = arr.size();
     int ret = INT_MAX;
-    for(int i=k-1;i<n;++i){
-        int mn = arr[i], mx=arr[i];
-        for(int j=i-k+1 ; j<=i;++j){
-            mx = max(mx, arr[j]);
-            mn = min(mn, arr[j]);
-        }
-        ret = min(ret, mx-mn);
+    for(int i=k-1;i<arr.size() ; ++i){
+        ret =  min(ret, arr[i] - arr[i-k+1]);
     }
     return ret;
 }
@@ -62,19 +56,15 @@ int minimumAbsoluteDifference(vector<int> arr) {
 ## Greedy Florist
 ```c++
 int getMinimumCost(int k, vector<int> c) {
+    sort(c.begin(), c.end(), [](int &a, int &b){
+       return a>b;
+    });
     int n = c.size();
-    sort(c.begin(), c.end());
-    int ret = 0, times = 1;
-    int cur=k;
-    for(int i=n-1;i>-1 ; i--){
-        if(cur>0){
-            ret+=times*c[i];
-            cur--;
-        }
-        if(cur==0){
-            cur = k;
-            times++;
-        }
+    int times = 0, ret= 0;
+    for(int i=0;i<n;++i){
+        if(i%k==0) times++;
+        ret += times * c[i];
+        
     }
     return ret;
 }
