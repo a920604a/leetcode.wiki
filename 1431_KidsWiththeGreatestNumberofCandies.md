@@ -11,13 +11,10 @@ title: 1431. Kids With the Greatest Number of Candies
 class Solution {
 public:
     vector<bool> kidsWithCandies(vector<int>& candies, int extraCandies) {
-        int n = candies.size();
-        int mx = *max_element(candies.begin(), candies.end());
-        vector<bool> ret(n, false);
-        for(int i =0;i<n;++i)
-        {
-            ret[i] = candies[i]+extraCandies >= mx? true:false;
-        }
+        vector<bool> ret;
+        int n = candies.size(), mx =0;
+        for(int c:candies) mx = max(mx, c);
+        for(int c:candies) ret.push_back( (c+extraCandies)>=mx?true:false );
         return ret;
     }
 };
