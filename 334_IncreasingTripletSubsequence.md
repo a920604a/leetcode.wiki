@@ -61,6 +61,7 @@ public:
 };
 ```
 #### option 2 - reduce dp
+初始化兩個最大值，然後便利每個元素，找遍歷為止最小的兩的元素存儲起來。當遍歷到 該元素大於這兩個值，則找到遞增三角形。
 ```c++
 class Solution {
 public:
@@ -117,7 +118,7 @@ public:
     - space complexity `O(n)`
 - option 2
     - time complexity `O(n)`
-    - space complexity `O(n)`
+    - space complexity `O(1)`
 - option 3 - Binary search
     - time complexity `O(nlogn)`
     - space complexity `O(n)`
