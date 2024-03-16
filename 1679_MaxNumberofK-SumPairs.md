@@ -32,48 +32,18 @@ public:
 };
 ```
 #### option 2 - hash table
-- Two pass
 ```c++
 class Solution {
 public:
     int maxOperations(vector<int>& nums, int k) {
         unordered_map<int,int> mp;
-        for(int n:nums) mp[n]++;
-        int count = 0;
-        for(int n:nums){
-            if(mp[k-n]>0 && mp[n]>0){
-                if(k-n == n && mp[n]>1){
-                    count++;
-                    mp[k-n]--;
-                    mp[n]--;    
-                }
-                else if(k-n!=n){
-                    count++;
-                    mp[k-n]--;
-                    mp[n]--;    
-                }
-                
-            }
-        }
-        return count;
-    }
-};
-```
-- One Pass
-```c++
-class Solution {
-public:
-    int maxOperations(vector<int>& nums, int k) {
-        unordered_map<int,int> mp;
-        int count = 0;
-        for(int n:nums){
-            if(mp[k-n]>0){
+        int n = nums.size(), count=0;
+        for(int i=0;i<n;++i){
+            if(mp.count(k - nums[i]) && mp[k-nums[i]]>0){
                 count++;
-                mp[k-n]--;
+                mp[k-nums[i]]--;
             }
-            else{
-                mp[n]++;
-            }
+            else mp[nums[i]]++;
         }
         return count;
     }
