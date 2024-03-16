@@ -9,6 +9,8 @@
 - [Cracking-the-coding-interview-part2](Cracking-the-coding-interview-part2)
 - [Grokking-the-Coding-Interview-Patterns](Grokking-the-Coding-Interview-Patterns)
 - [HackerRank](HackerRank)
+- [LeetCode 75](Leetocde75)
+- [Top Interview 100](top100)
 
 ## Tutorial
 - [資料結構](資料結構)
