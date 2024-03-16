@@ -12,7 +12,7 @@ comments: false
 ### Array/String
 - [1768. Merge Strings Alternately](1768_MergeStringsAlternately)
 - 1071 Greatest Common Divisor of Strings *
-- [1431. Kids With the Greatest Number of Candies](1431_KidsWiththeGreatestNumberofCandies)
+- [1431. Kids With the Greatest Number of Candies * ](1431_KidsWiththeGreatestNumberofCandies)
 - [605. Can Place Flowers](605_CanPlaceFlowers)
 - [345. Reverse Vowels of a String](345_ReverseVowelsofaString)
 - [151. Reverse Words in a String](151_ReverseWordsinaString)
