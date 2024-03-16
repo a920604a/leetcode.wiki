@@ -17,7 +17,7 @@ comments: false
 - [345. Reverse Vowels of a String](345_ReverseVowelsofaString)
 - [151. Reverse Words in a String](151_ReverseWordsinaString)
 - [238. Product of Array Except Self](238_ProductofArrayExceptSelf)
-> 334. Increasing Triplet Subsequence
+- 334 Increasing Triplet Subsequence *(O(1))
 > 443. String Compression
 ### Two Pointers
 - [283. Move Zeroes](283_MoveZeroes)
