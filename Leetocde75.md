@@ -23,7 +23,7 @@ comments: false
 - [283. Move Zeroes](283_MoveZeroes)
 - [392. Is Subsequence](392_IsSubsequence)
 - [11. Container With Most Water](111_MinimumDepthofBinaryTree)
-- [1679. Max Number of K-Sum Pairs](1679_MaxNumberofK-SumPairs) need to improve it!!!
+- [1679. Max Number of K-Sum Pairs *](1679_MaxNumberofK-SumPairs)
 ### Sliding Window
 - [643. Maximum Average Subarray I](643_MaximumAverageSubarrayI)
 - [1456. Maximum Number of Vowels in a Substring of Given Length](1456_MaximumNumberofVowelsinaSubstringofGivenLength)
