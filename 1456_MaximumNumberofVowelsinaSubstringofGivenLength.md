@@ -42,6 +42,28 @@ public:
     }
 };
 ```
+```c++
+class Solution {
+public:
+    bool isVowel(char c){
+        return c=='a' || c=='e' || c=='i' || c=='o' || c=='u';
+    }
+    int maxVowels(string s, int k) {
+        int ret = 0, l=0, r=0, n=s.size();
+        int window=0;
+        while(r<n){
+            char c = s[r++];
+            window+=isVowel(c);
+            while(r-l>k){
+                char d = s[l++];
+                window-=isVowel(d);
+            }
+            ret = max(ret, window);
+        }
+        return ret;
+    }
+};
+```
 
 ## analysis
 - time complexity `O(n)`
