@@ -35,7 +35,10 @@ comments: false
 ### Hash Map/Set
 - [2215. Find the Difference of Two Arrays](2215_FindtheDifferenceofTwoArrays)
 - [1207. Unique Number of Occurrences](1207_UniqueNumberofOccurrences)
+- [1657. Determine if Two Strings Are Close *](1675_DetermineifTwoStringsAreClose)
+- [2352. Equal Row and Column Pairs *](2352_EqualRowandColumnPairs)
 ### Stack Map
+- [2390. Removing Stars From a String](2390_RemovingStarsFromaString)
 ### Queue
 ### Linked List
 ### Binary Tree - DFS
